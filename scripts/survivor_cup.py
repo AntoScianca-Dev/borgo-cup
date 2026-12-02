@@ -8,6 +8,24 @@ from utils_cli import (
 NOME_SURVIVOR = "Survivor Cup"
 ULTIMO_STEP_DOPPIA_ELIMINAZIONE = 9  # fino allo step 9 escono 2 squadre, dal 10 una sola
 
+NOME_CAMPIONATO = "Campionato"
+
+def punteggi_campionato(classifiche, giornata):
+    campionato = next(
+        (c for c in classifiche if c.get("nome") == NOME_CAMPIONATO),
+        None
+    )
+
+    if not campionato:
+        return {}
+
+    chiave = str((giornata*2)+1)
+
+    return {
+        p["id"]: p["punteggiGiornata"][chiave]
+        for p in campionato.get("partecipanti", [])
+        if chiave in p.get("punteggiGiornata", {})
+    }
 
 def eliminati_per_step(step):
     return 2 if step <= ULTIMO_STEP_DOPPIA_ELIMINAZIONE else 1
@@ -87,12 +105,19 @@ def risolvi_spareggio(comp, classifiche):
 
 # --- Punteggi dello step --------------------------------------
 
-def inserisci_punteggi_step(attivi, step):
+def inserisci_punteggi_step(attivi, step, classifiche):
     """Ritorna True se tutti i punteggi sono inseriti, False se l'utente annulla."""
     chiave = str(step)
 
+    dal_campionato = punteggi_campionato(classifiche, step)
+
+    for p in attivi:
+        if chiave not in p.get("punteggiGiornata", {}) and p["id"] in dal_campionato:
+            p.setdefault("punteggiGiornata", {})[chiave] = dal_campionato[p["id"]]
+
     print(f"\nPunteggi dello step {step} ({len(attivi)} squadre attive):")
-    for p in sorted(attivi, key=lambda x: x["id"]):
+    ordinati = sorted(attivi, key=lambda p: p.get("punteggiGiornata", {}).get(chiave, -1),reverse=True)
+    for p in ordinati:
         valore = p.get("punteggiGiornata", {}).get(chiave)
         print(f"  [{p['id']:>2}] {p['nome']:<25} {'✓ ' + fmt(valore) if valore is not None else '–'}")
 
@@ -172,7 +197,7 @@ def aggiorna_survivor_cup(comp, data_comp, classifiche):
     backup = deepcopy(partecipanti)
 
     while True:
-        if not inserisci_punteggi_step(attivi, step):
+        if not inserisci_punteggi_step(attivi, step, classifiche):
             comp["partecipanti"] = backup
             print("Nessuna modifica.")
             return

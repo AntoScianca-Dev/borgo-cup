@@ -4,22 +4,37 @@ NOME_CAMPIONATO = "Campionato"
 NOME_TOP = "Punteggio Più Alto di Giornata"
 
 # --- 1. Punteggi di giornata ----------------------------------
+def print_residui(partecipanti, giornata, chiave):
+    print(f"\nSquadre senza punteggio per la {giornata}ª giornata:")
+
+    for p in sorted(partecipanti, key=lambda x: x["id"]):
+        if chiave not in p.get("punteggiGiornata", {}):
+            print(f" [{p['id']:>2}] {p['nome']:<25} –")
+
+def print_inseriti(partecipanti, giornata, chiave):
+    print(f"\nPunteggi della {giornata}ª giornata:")
+    ordinati = sorted(
+        partecipanti,
+        key=lambda p: p.get("punteggiGiornata", {}).get(chiave, -1),
+        reverse=True
+    )
+    for p in ordinati:
+        valore = p.get("punteggiGiornata", {}).get(chiave)
+        print(f" [{p['id']:>2}] {p['nome']:<25} {'✓ ' + fmt(valore) if valore is not None else '–'}")
 
 def inserisci_punteggi(partecipanti, giornata):
     """Punteggio di giornata squadra per squadra. Ritorna False se non è stato inserito nulla."""
     chiave = str(giornata)
 
-    print(f"\nPunteggi della {giornata}ª giornata:")
-    for p in sorted(partecipanti, key=lambda x: x["id"]):
-        valore = p.get("punteggiGiornata", {}).get(chiave)
-        print(f"  [{p['id']:>2}] {p['nome']:<25} {'✓ ' + fmt(valore) if valore is not None else '–'}")
-
     while True:
         inseriti = sum(1 for p in partecipanti if chiave in p.get("punteggiGiornata", {}))
+        if inseriti<24:
+            print_residui(partecipanti,giornata,chiave)
+        else: print_inseriti(partecipanti,giornata,chiave)
         p = chiedi_partecipante(
             partecipanti, f"\n[{inseriti}/{len(partecipanti)}] ID squadra (INVIO per terminare): "
         )
-
+        
         if p is None:
             if inseriti == 0:
                 return False
