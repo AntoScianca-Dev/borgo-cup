@@ -247,7 +247,7 @@ export default function AdminMercato() {
     }, [picker, cambi, rosaSquadra, tuttiCalciatori, idGiocatoriInVendita])
 
     // Totali Economici
-    const creditiResidui = squadraSelezionata?.creditiResidui || 0
+    const creditiResidui = squadraSelezionata?.crediti || 0
 
     const totaleVendite = useMemo(() => {
         return cambi.reduce(
