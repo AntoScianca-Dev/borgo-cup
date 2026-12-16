@@ -5,7 +5,7 @@ import argparse
 from collections import Counter
 
 # Nomi dei file di input e output
-CSV_FILE = "scripts/borgo-cup_rostersM1.csv"
+CSV_FILE = "scripts/borgo-cup_rostersM2.csv"
 SQUADRE_FILE = "src/assets/data/squadre.json"
 CALCIATORI_FILE = "src/assets/data/calciatori.json"
 ROSE_OUTPUT_FILE = "src/assets/data/rose.json"

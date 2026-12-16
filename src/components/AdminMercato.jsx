@@ -1,6 +1,7 @@
 import { useState, useMemo, useRef } from 'react'
 import { toPng } from 'html-to-image'
 import SelezionaGiocatoreModale from './SelezionaGiocatoreModale'
+import { Link } from 'react-router-dom'
 
 // Importazione dati JSON
 import squadreData from '../assets/data/squadre.json'
@@ -356,7 +357,22 @@ export default function AdminMercato() {
     return (
         <div className="space-y-8">
             {/* Banner (stesso stile della pagina Squadre) */}
-            <div className="relative text-4xl h-20 tracking-tight flex items-center justify-center py-6 rounded-tl-4xl rounded-br-4xl font-extrabold text-sky-50 text-shadow-2xs text-shadow-sky-950 bg-linear-to-br from-sky-800 to-sky-950">
+            <div className="relative gap-4 text-4xl h-20 tracking-tight flex items-center justify-center py-6 rounded-tl-4xl rounded-br-4xl font-extrabold text-sky-50 text-shadow-2xs text-shadow-sky-950 bg-linear-to-br from-sky-800 to-sky-950">
+                <button
+                    className="bg-white/15 hover:bg-white/25 text-[1.2rem] font-semibold px-4 py-2 rounded-xl active:scale-95 transition cursor-pointer text-shadow-none"
+                >
+                    <Link
+                        to={'/admin-mercato'}
+                        className="hover:text-amber-100 transition font-medium"
+                        >
+                        Mercato
+                    </Link>
+                </button>
+                <button
+                    className="bg-white/15 hover:bg-white/25 text-[1.2rem] font-semibold px-4 py-2 rounded-xl active:scale-95 transition cursor-pointer text-shadow-none"
+                >
+                    Pagamenti
+                </button>
                 <button
                     onClick={handleLogout}
                     className="absolute right-4 top-1/2 -translate-y-1/2 bg-white/15 hover:bg-white/25 text-sm font-semibold px-4 py-2 rounded-xl active:scale-95 transition cursor-pointer text-shadow-none"

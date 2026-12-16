@@ -180,6 +180,11 @@
                 "stagione": "2024/25",
                 "idComp": 12,
                 "competizione": "Europa League"
+            },
+            {   
+                "stagione": "2026/27",
+                "idComp": 8,
+                "competizione": "Squid Game Cup"
             }
         ]
         },

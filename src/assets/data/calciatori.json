@@ -12,7 +12,7 @@
             "id": 4,
             "ruolo": "P",
             "nome": "Sportiello",
-            "quotazione": 2,
+            "quotazione": 3,
             "selezionato": 1,
             "squadraA": "Atalanta"
         },
@@ -21,7 +21,7 @@
             "ruolo": "C",
             "nome": "De Roon",
             "quotazione": 6,
-            "selezionato": 0,
+            "selezionato": 1,
             "squadraA": "Roma"
         },
         {
@@ -37,7 +37,7 @@
             "ruolo": "C",
             "nome": "Zielinski",
             "quotazione": 18,
-            "selezionato": 2,
+            "selezionato": 1,
             "squadraA": "Inter"
         },
         {
@@ -52,8 +52,8 @@
             "id": 184,
             "ruolo": "C",
             "nome": "Bernardeschi",
-            "quotazione": 19,
-            "selezionato": 2,
+            "quotazione": 18,
+            "selezionato": 1,
             "squadraA": "Bologna"
         },
         {
@@ -85,7 +85,7 @@
             "id": 254,
             "ruolo": "D",
             "nome": "Dimarco",
-            "quotazione": 20,
+            "quotazione": 19,
             "selezionato": 13,
             "squadraA": "Inter"
         },
@@ -103,7 +103,7 @@
             "nome": "Neto",
             "squadraA": "Juventus",
             "quotazione": 1,
-            "selezionato": 1
+            "selezionato": 2
         },
         {
             "id": 294,
@@ -117,8 +117,8 @@
             "id": 309,
             "ruolo": "A",
             "nome": "Dybala",
-            "quotazione": 18,
-            "selezionato": 1,
+            "quotazione": 17,
+            "selezionato": 0,
             "squadraA": "Roma"
         },
         {
@@ -193,7 +193,7 @@
             "id": 530,
             "ruolo": "C",
             "nome": "Pellegrini Lo.",
-            "quotazione": 4,
+            "quotazione": 3,
             "selezionato": 0,
             "squadraA": "Roma"
         },
@@ -201,7 +201,7 @@
             "id": 531,
             "ruolo": "A",
             "nome": "Berardi",
-            "quotazione": 14,
+            "quotazione": 13,
             "selezionato": 0,
             "squadraA": "Sassuolo"
         },
@@ -210,7 +210,7 @@
             "ruolo": "C",
             "nome": "Politano",
             "quotazione": 17,
-            "selezionato": 2,
+            "selezionato": 1,
             "squadraA": "Napoli"
         },
         {
@@ -225,15 +225,15 @@
             "id": 554,
             "ruolo": "D",
             "nome": "Zappacosta",
-            "quotazione": 4,
-            "selezionato": 1,
+            "quotazione": 5,
+            "selezionato": 7,
             "squadraA": "Atalanta"
         },
         {
             "id": 572,
             "ruolo": "P",
             "nome": "Meret",
-            "quotazione": 8,
+            "quotazione": 7,
             "selezionato": 7,
             "squadraA": "Napoli"
         },
@@ -257,15 +257,15 @@
             "id": 632,
             "ruolo": "C",
             "nome": "Zaccagni",
-            "quotazione": 24,
-            "selezionato": 2,
+            "quotazione": 26,
+            "selezionato": 4,
             "squadraA": "Lazio"
         },
         {
             "id": 779,
             "ruolo": "C",
             "nome": "Cristante",
-            "quotazione": 16,
+            "quotazione": 17,
             "selezionato": 0,
             "squadraA": "Roma"
         },
@@ -306,7 +306,7 @@
             "id": 827,
             "ruolo": "C",
             "nome": "Locatelli",
-            "quotazione": 6,
+            "quotazione": 5,
             "selezionato": 0,
             "squadraA": "Juventus"
         },
@@ -315,14 +315,14 @@
             "ruolo": "C",
             "nome": "Kessiè",
             "quotazione": 13,
-            "selezionato": 0,
+            "selezionato": 2,
             "squadraA": "Atalanta"
         },
         {
             "id": 1852,
             "ruolo": "D",
             "nome": "Spinazzola",
-            "quotazione": 7,
+            "quotazione": 6,
             "selezionato": 0,
             "squadraA": "Napoli"
         },
@@ -330,7 +330,7 @@
             "id": 1870,
             "ruolo": "C",
             "nome": "Barella",
-            "quotazione": 18,
+            "quotazione": 19,
             "selezionato": 1,
             "squadraA": "Inter"
         },
@@ -339,7 +339,7 @@
             "ruolo": "C",
             "nome": "Deiola",
             "quotazione": 4,
-            "selezionato": 0,
+            "selezionato": 2,
             "squadraA": "Cagliari"
         },
         {
@@ -347,7 +347,7 @@
             "ruolo": "P",
             "nome": "Di Gennaro",
             "quotazione": 1,
-            "selezionato": 5,
+            "selezionato": 6,
             "squadraA": "Inter"
         },
         {
@@ -362,7 +362,7 @@
             "id": 1933,
             "ruolo": "C",
             "nome": "Mandragora",
-            "quotazione": 12,
+            "quotazione": 14,
             "selezionato": 0,
             "squadraA": "Torino"
         },
@@ -378,7 +378,7 @@
             "id": 2038,
             "ruolo": "A",
             "nome": "Pinamonti",
-            "quotazione": 16,
+            "quotazione": 15,
             "selezionato": 0,
             "squadraA": "Lazio"
         },
@@ -386,15 +386,15 @@
             "id": 2061,
             "ruolo": "A",
             "nome": "Simeone",
-            "quotazione": 18,
-            "selezionato": 2,
+            "quotazione": 19,
+            "selezionato": 1,
             "squadraA": "Torino"
         },
         {
             "id": 2077,
             "ruolo": "C",
             "nome": "Pasalic",
-            "quotazione": 5,
+            "quotazione": 6,
             "selezionato": 0,
             "squadraA": "Atalanta"
         },
@@ -402,7 +402,7 @@
             "id": 2097,
             "ruolo": "A",
             "nome": "Kean",
-            "quotazione": 13,
+            "quotazione": 12,
             "selezionato": 1,
             "squadraA": "Como"
         },
@@ -411,8 +411,8 @@
             "ruolo": "A",
             "nome": "Pellegri",
             "squadraA": "Torino",
-            "quotazione": 3,
-            "selezionato": 0
+            "quotazione": 4,
+            "selezionato": 1
         },
         {
             "id": 2115,
@@ -451,8 +451,8 @@
             "id": 2137,
             "ruolo": "A",
             "nome": "Scamacca",
-            "quotazione": 11,
-            "selezionato": 1,
+            "quotazione": 13,
+            "selezionato": 0,
             "squadraA": "Atalanta"
         },
         {
@@ -467,8 +467,8 @@
             "id": 2167,
             "ruolo": "C",
             "nome": "Orsolini",
-            "quotazione": 20,
-            "selezionato": 3,
+            "quotazione": 19,
+            "selezionato": 1,
             "squadraA": "Bologna"
         },
         {
@@ -483,7 +483,7 @@
             "id": 2170,
             "ruolo": "P",
             "nome": "Milinkovic-Savic V.",
-            "quotazione": 12,
+            "quotazione": 13,
             "selezionato": 8,
             "squadraA": "Napoli"
         },
@@ -499,15 +499,15 @@
             "id": 2194,
             "ruolo": "C",
             "nome": "Calhanoglu",
-            "quotazione": 25,
-            "selezionato": 13,
+            "quotazione": 24,
+            "selezionato": 6,
             "squadraA": "Inter"
         },
         {
             "id": 2263,
             "ruolo": "D",
             "nome": "Lazzari",
-            "quotazione": 3,
+            "quotazione": 2,
             "selezionato": 1,
             "squadraA": "Lazio"
         },
@@ -515,8 +515,8 @@
             "id": 2296,
             "ruolo": "D",
             "nome": "Mancini",
-            "quotazione": 10,
-            "selezionato": 1,
+            "quotazione": 9,
+            "selezionato": 0,
             "squadraA": "Roma"
         },
         {
@@ -557,7 +557,7 @@
             "id": 2423,
             "ruolo": "C",
             "nome": "Pulisic",
-            "quotazione": 29,
+            "quotazione": 31,
             "selezionato": 3,
             "squadraA": "Milan"
         },
@@ -573,8 +573,8 @@
             "id": 2517,
             "ruolo": "C",
             "nome": "De Bruyne",
-            "quotazione": 22,
-            "selezionato": 3,
+            "quotazione": 24,
+            "selezionato": 1,
             "squadraA": "Napoli"
         },
         {
@@ -582,7 +582,7 @@
             "ruolo": "P",
             "nome": "De Gea",
             "quotazione": 5,
-            "selezionato": 2,
+            "selezionato": 1,
             "squadraA": "Fiorentina"
         },
         {
@@ -590,14 +590,14 @@
             "ruolo": "D",
             "nome": "Darmian",
             "squadraA": "Bologna",
-            "quotazione": 7,
+            "quotazione": 6,
             "selezionato": 0
         },
         {
             "id": 2528,
             "ruolo": "C",
             "nome": "Matic",
-            "quotazione": 12,
+            "quotazione": 13,
             "selezionato": 0,
             "squadraA": "Sassuolo"
         },
@@ -605,7 +605,7 @@
             "id": 2529,
             "ruolo": "C",
             "nome": "Mkhitaryan",
-            "quotazione": 7,
+            "quotazione": 6,
             "selezionato": 0,
             "squadraA": "Inter"
         },
@@ -663,7 +663,7 @@
             "id": 2741,
             "ruolo": "C",
             "nome": "Pessina",
-            "quotazione": 8,
+            "quotazione": 9,
             "selezionato": 0,
             "squadraA": "Monza"
         },
@@ -671,8 +671,8 @@
             "id": 2764,
             "ruolo": "A",
             "nome": "Martinez L.",
-            "quotazione": 33,
-            "selezionato": 23,
+            "quotazione": 35,
+            "selezionato": 22,
             "squadraA": "Inter"
         },
         {
@@ -680,14 +680,14 @@
             "ruolo": "C",
             "nome": "Odgaard",
             "quotazione": 6,
-            "selezionato": 0,
+            "selezionato": 1,
             "squadraA": "Bologna"
         },
         {
             "id": 2766,
             "ruolo": "C",
             "nome": "Zaniolo",
-            "quotazione": 14,
+            "quotazione": 16,
             "selezionato": 1,
             "squadraA": "Udinese"
         },
@@ -696,7 +696,7 @@
             "ruolo": "D",
             "nome": "Bremer",
             "quotazione": 19,
-            "selezionato": 6,
+            "selezionato": 8,
             "squadraA": "Juventus"
         },
         {
@@ -712,7 +712,7 @@
             "ruolo": "P",
             "nome": "Provedel",
             "quotazione": 6,
-            "selezionato": 9,
+            "selezionato": 8,
             "squadraA": "Inter"
         },
         {
@@ -727,7 +727,7 @@
             "id": 2816,
             "ruolo": "D",
             "nome": "Di Lorenzo",
-            "quotazione": 10,
+            "quotazione": 9,
             "selezionato": 6,
             "squadraA": "Napoli"
         },
@@ -735,8 +735,8 @@
             "id": 2832,
             "ruolo": "A",
             "nome": "Boga",
-            "quotazione": 10,
-            "selezionato": 1,
+            "quotazione": 11,
+            "selezionato": 0,
             "squadraA": "Juventus"
         },
         {
@@ -744,23 +744,23 @@
             "ruolo": "P",
             "nome": "Contini",
             "quotazione": 1,
-            "selezionato": 4,
+            "selezionato": 5,
             "squadraA": "Napoli"
         },
         {
             "id": 2848,
             "ruolo": "C",
             "nome": "Frattesi",
-            "quotazione": 20,
-            "selezionato": 16,
+            "quotazione": 21,
+            "selezionato": 15,
             "squadraA": "Lazio"
         },
         {
             "id": 2857,
             "ruolo": "C",
             "nome": "Traorè Hj.",
-            "quotazione": 8,
-            "selezionato": 0,
+            "quotazione": 9,
+            "selezionato": 1,
             "squadraA": "Genoa"
         },
         {
@@ -783,7 +783,7 @@
             "id": 4147,
             "ruolo": "D",
             "nome": "Caleta-Car",
-            "quotazione": 3,
+            "quotazione": 4,
             "selezionato": 0,
             "squadraA": "Sassuolo"
         },
@@ -791,8 +791,8 @@
             "id": 4159,
             "ruolo": "D",
             "nome": "Akanji",
-            "quotazione": 10,
-            "selezionato": 1,
+            "quotazione": 9,
+            "selezionato": 0,
             "squadraA": "Inter"
         },
         {
@@ -800,15 +800,15 @@
             "ruolo": "D",
             "nome": "Pavard",
             "quotazione": 3,
-            "selezionato": 0,
+            "selezionato": 1,
             "squadraA": "Inter"
         },
         {
             "id": 4179,
             "ruolo": "C",
             "nome": "Gonzalez N.",
-            "quotazione": 11,
-            "selezionato": 4,
+            "quotazione": 10,
+            "selezionato": 3,
             "squadraA": "Juventus"
         },
         {
@@ -816,7 +816,7 @@
             "ruolo": "C",
             "nome": "Loftus-Cheek",
             "quotazione": 3,
-            "selezionato": 2,
+            "selezionato": 0,
             "squadraA": "Milan"
         },
         {
@@ -832,14 +832,14 @@
             "ruolo": "C",
             "nome": "Zambo Anguissa",
             "quotazione": 8,
-            "selezionato": 0,
+            "selezionato": 1,
             "squadraA": "Napoli"
         },
         {
             "id": 4236,
             "ruolo": "P",
             "nome": "Muric",
-            "quotazione": 4,
+            "quotazione": 5,
             "selezionato": 0,
             "squadraA": "Sassuolo"
         },
@@ -847,8 +847,8 @@
             "id": 4260,
             "ruolo": "C",
             "nome": "Winks",
-            "quotazione": 6,
-            "selezionato": 0,
+            "quotazione": 7,
+            "selezionato": 1,
             "squadraA": "Cagliari"
         },
         {
@@ -863,7 +863,7 @@
             "id": 4287,
             "ruolo": "C",
             "nome": "Lobotka",
-            "quotazione": 11,
+            "quotazione": 12,
             "selezionato": 0,
             "squadraA": "Napoli"
         },
@@ -887,15 +887,15 @@
             "id": 4349,
             "ruolo": "C",
             "nome": "Nicolussi Caviglia",
-            "quotazione": 2,
-            "selezionato": 0,
+            "quotazione": 3,
+            "selezionato": 3,
             "squadraA": "Parma"
         },
         {
             "id": 4359,
             "ruolo": "A",
             "nome": "Piccoli",
-            "quotazione": 9,
+            "quotazione": 8,
             "selezionato": 1,
             "squadraA": "Bologna"
         },
@@ -935,7 +935,7 @@
             "id": 4375,
             "ruolo": "D",
             "nome": "Terzic",
-            "quotazione": 8,
+            "quotazione": 7,
             "selezionato": 0,
             "squadraA": "Frosinone"
         },
@@ -944,22 +944,22 @@
             "ruolo": "D",
             "nome": "Ranieri L.",
             "quotazione": 2,
-            "selezionato": 0,
+            "selezionato": 2,
             "squadraA": "Fiorentina"
         },
         {
             "id": 4387,
             "ruolo": "A",
             "nome": "Adorante",
-            "quotazione": 6,
-            "selezionato": 0,
+            "quotazione": 7,
+            "selezionato": 3,
             "squadraA": "Venezia"
         },
         {
             "id": 4401,
             "ruolo": "D",
             "nome": "Gabbia",
-            "quotazione": 3,
+            "quotazione": 2,
             "selezionato": 0,
             "squadraA": "Milan"
         },
@@ -1040,8 +1040,8 @@
             "id": 4479,
             "ruolo": "C",
             "nome": "Elmas",
-            "quotazione": 13,
-            "selezionato": 0,
+            "quotazione": 14,
+            "selezionato": 3,
             "squadraA": "Atalanta"
         },
         {
@@ -1056,7 +1056,7 @@
             "id": 4502,
             "ruolo": "D",
             "nome": "Gallo",
-            "quotazione": 7,
+            "quotazione": 8,
             "selezionato": 0,
             "squadraA": "Lecce"
         },
@@ -1082,7 +1082,7 @@
             "ruolo": "D",
             "nome": "Celik",
             "quotazione": 6,
-            "selezionato": 1,
+            "selezionato": 3,
             "squadraA": "Juventus"
         },
         {
@@ -1106,7 +1106,7 @@
             "id": 4705,
             "ruolo": "D",
             "nome": "Balerdi",
-            "quotazione": 15,
+            "quotazione": 16,
             "selezionato": 1,
             "squadraA": "Roma"
         },
@@ -1123,7 +1123,7 @@
             "id": 4734,
             "ruolo": "D",
             "nome": "Miranda J.",
-            "quotazione": 17,
+            "quotazione": 18,
             "selezionato": 2,
             "squadraA": "Bologna"
         },
@@ -1131,7 +1131,7 @@
             "id": 4751,
             "ruolo": "D",
             "nome": "Tomori",
-            "quotazione": 10,
+            "quotazione": 11,
             "selezionato": 0,
             "squadraA": "Milan"
         },
@@ -1148,23 +1148,23 @@
             "id": 4777,
             "ruolo": "C",
             "nome": "McTominay",
-            "quotazione": 19,
-            "selezionato": 2,
+            "quotazione": 20,
+            "selezionato": 10,
             "squadraA": "Napoli"
         },
         {
             "id": 4807,
             "ruolo": "D",
             "nome": "Hermoso",
-            "quotazione": 17,
-            "selezionato": 0,
+            "quotazione": 16,
+            "selezionato": 1,
             "squadraA": "Roma"
         },
         {
             "id": 4817,
             "ruolo": "D",
             "nome": "Pedraza",
-            "quotazione": 8,
+            "quotazione": 7,
             "selezionato": 0,
             "squadraA": "Lazio"
         },
@@ -1172,7 +1172,7 @@
             "id": 4845,
             "ruolo": "D",
             "nome": "Correia T.",
-            "quotazione": 4,
+            "quotazione": 3,
             "selezionato": 0,
             "squadraA": "Venezia"
         },
@@ -1181,7 +1181,7 @@
             "ruolo": "C",
             "nome": "Chukwueze",
             "quotazione": 9,
-            "selezionato": 2,
+            "selezionato": 1,
             "squadraA": "Milan"
         },
         {
@@ -1205,7 +1205,7 @@
             "ruolo": "A",
             "nome": "Thuram",
             "quotazione": 38,
-            "selezionato": 2,
+            "selezionato": 1,
             "squadraA": "Inter"
         },
         {
@@ -1220,7 +1220,7 @@
             "id": 4892,
             "ruolo": "C",
             "nome": "Saelemaekers",
-            "quotazione": 9,
+            "quotazione": 8,
             "selezionato": 0,
             "squadraA": "Milan"
         },
@@ -1229,7 +1229,7 @@
             "ruolo": "A",
             "nome": "Maldini",
             "quotazione": 19,
-            "selezionato": 7,
+            "selezionato": 3,
             "squadraA": "Cagliari"
         },
         {
@@ -1237,22 +1237,22 @@
             "ruolo": "C",
             "nome": "Douglas Luiz",
             "quotazione": 8,
-            "selezionato": 4,
+            "selezionato": 2,
             "squadraA": "Juventus"
         },
         {
             "id": 4923,
             "ruolo": "A",
             "nome": "Colombo",
-            "quotazione": 5,
-            "selezionato": 3,
+            "quotazione": 4,
+            "selezionato": 1,
             "squadraA": "Genoa"
         },
         {
             "id": 4925,
             "ruolo": "D",
             "nome": "Carboni A.",
-            "quotazione": 5,
+            "quotazione": 6,
             "selezionato": 1,
             "squadraA": "Monza"
         },
@@ -1269,7 +1269,7 @@
             "id": 4947,
             "ruolo": "C",
             "nome": "Brescianini",
-            "quotazione": 6,
+            "quotazione": 5,
             "selezionato": 0,
             "squadraA": "Fiorentina"
         },
@@ -1277,7 +1277,7 @@
             "id": 4952,
             "ruolo": "D",
             "nome": "Monterisi",
-            "quotazione": 7,
+            "quotazione": 10,
             "selezionato": 0,
             "squadraA": "Frosinone"
         },
@@ -1293,8 +1293,8 @@
             "id": 4964,
             "ruolo": "P",
             "nome": "Vicario",
-            "quotazione": 13,
-            "selezionato": 0,
+            "quotazione": 12,
+            "selezionato": 1,
             "squadraA": "Juventus"
         },
         {
@@ -1309,7 +1309,7 @@
             "id": 4973,
             "ruolo": "C",
             "nome": "McKennie",
-            "quotazione": 12,
+            "quotazione": 13,
             "selezionato": 0,
             "squadraA": "Juventus"
         },
@@ -1325,7 +1325,7 @@
             "id": 4994,
             "ruolo": "D",
             "nome": "Vojvoda",
-            "quotazione": 4,
+            "quotazione": 5,
             "selezionato": 5,
             "squadraA": "Udinese"
         },
@@ -1334,7 +1334,7 @@
             "ruolo": "D",
             "nome": "Molina N.",
             "quotazione": 14,
-            "selezionato": 4,
+            "selezionato": 1,
             "squadraA": "Roma"
         },
         {
@@ -1342,14 +1342,14 @@
             "ruolo": "C",
             "nome": "Ilic",
             "quotazione": 3,
-            "selezionato": 3,
+            "selezionato": 1,
             "squadraA": "Lecce"
         },
         {
             "id": 5010,
             "ruolo": "D",
             "nome": "Ismajli",
-            "quotazione": 8,
+            "quotazione": 7,
             "selezionato": 0,
             "squadraA": "Torino"
         },
@@ -1358,7 +1358,7 @@
             "ruolo": "D",
             "nome": "Pavlovic",
             "quotazione": 10,
-            "selezionato": 2,
+            "selezionato": 3,
             "squadraA": "Milan"
         },
         {
@@ -1390,7 +1390,7 @@
             "ruolo": "C",
             "nome": "Samardzic",
             "quotazione": 10,
-            "selezionato": 2,
+            "selezionato": 0,
             "squadraA": "Atalanta"
         },
         {
@@ -1405,7 +1405,7 @@
             "id": 5172,
             "ruolo": "C",
             "nome": "Jones C.",
-            "quotazione": 8,
+            "quotazione": 7,
             "selezionato": 0,
             "squadraA": "Inter"
         },
@@ -1422,15 +1422,15 @@
             "ruolo": "C",
             "nome": "Musah",
             "quotazione": 8,
-            "selezionato": 0,
+            "selezionato": 1,
             "squadraA": "Milan"
         },
         {
             "id": 5298,
             "ruolo": "C",
             "nome": "Pobega",
-            "quotazione": 18,
-            "selezionato": 0,
+            "quotazione": 19,
+            "selezionato": 1,
             "squadraA": "Bologna"
         },
         {
@@ -1446,7 +1446,7 @@
             "ruolo": "D",
             "nome": "Valenti",
             "quotazione": 1,
-            "selezionato": 2,
+            "selezionato": 0,
             "squadraA": "Parma"
         },
         {
@@ -1470,7 +1470,7 @@
             "id": 5336,
             "ruolo": "A",
             "nome": "Nzola",
-            "quotazione": 10,
+            "quotazione": 11,
             "selezionato": 0,
             "squadraA": "Cagliari"
         },
@@ -1479,7 +1479,7 @@
             "ruolo": "D",
             "nome": "Dragusin",
             "quotazione": 4,
-            "selezionato": 2,
+            "selezionato": 4,
             "squadraA": "Fiorentina"
         },
         {
@@ -1494,7 +1494,7 @@
             "id": 5422,
             "ruolo": "C",
             "nome": "Zalewski",
-            "quotazione": 17,
+            "quotazione": 18,
             "selezionato": 0,
             "squadraA": "Atalanta"
         },
@@ -1502,7 +1502,7 @@
             "id": 5424,
             "ruolo": "D",
             "nome": "Amey",
-            "quotazione": 3,
+            "quotazione": 2,
             "selezionato": 0,
             "squadraA": "Frosinone"
         },
@@ -1519,8 +1519,8 @@
             "id": 5436,
             "ruolo": "A",
             "nome": "Raimondo",
-            "quotazione": 17,
-            "selezionato": 1,
+            "quotazione": 18,
+            "selezionato": 0,
             "squadraA": "Frosinone"
         },
         {
@@ -1543,7 +1543,7 @@
             "id": 5457,
             "ruolo": "C",
             "nome": "Maleh",
-            "quotazione": 7,
+            "quotazione": 8,
             "selezionato": 2,
             "squadraA": "Lecce"
         },
@@ -1559,7 +1559,7 @@
             "id": 5481,
             "ruolo": "D",
             "nome": "Mazzocchi",
-            "quotazione": 5,
+            "quotazione": 6,
             "selezionato": 0,
             "squadraA": "Venezia"
         },
@@ -1584,7 +1584,7 @@
             "id": 5500,
             "ruolo": "C",
             "nome": "Cancellieri",
-            "quotazione": 10,
+            "quotazione": 11,
             "selezionato": 0,
             "squadraA": "Lazio"
         },
@@ -1592,7 +1592,7 @@
             "id": 5504,
             "ruolo": "C",
             "nome": "Coulibaly L.",
-            "quotazione": 15,
+            "quotazione": 16,
             "selezionato": 0,
             "squadraA": "Lecce"
         },
@@ -1608,8 +1608,8 @@
             "id": 5514,
             "ruolo": "D",
             "nome": "Vasquez",
-            "quotazione": 6,
-            "selezionato": 0,
+            "quotazione": 5,
+            "selezionato": 1,
             "squadraA": "Genoa"
         },
         {
@@ -1617,7 +1617,7 @@
             "ruolo": "D",
             "nome": "Cambiaso",
             "quotazione": 6,
-            "selezionato": 1,
+            "selezionato": 0,
             "squadraA": "Juventus"
         },
         {
@@ -1625,7 +1625,7 @@
             "ruolo": "D",
             "nome": "Scalvini",
             "quotazione": 6,
-            "selezionato": 1,
+            "selezionato": 3,
             "squadraA": "Atalanta"
         },
         {
@@ -1681,7 +1681,7 @@
             "id": 5585,
             "ruolo": "A",
             "nome": "Malen",
-            "quotazione": 40,
+            "quotazione": 41,
             "selezionato": 24,
             "squadraA": "Roma"
         },
@@ -1689,7 +1689,7 @@
             "id": 5589,
             "ruolo": "C",
             "nome": "Konè M.",
-            "quotazione": 15,
+            "quotazione": 16,
             "selezionato": 1,
             "squadraA": "Roma"
         },
@@ -1698,14 +1698,14 @@
             "ruolo": "D",
             "nome": "Pongracic",
             "quotazione": 5,
-            "selezionato": 0,
+            "selezionato": 1,
             "squadraA": "Fiorentina"
         },
         {
             "id": 5620,
             "ruolo": "D",
             "nome": "Tavares N.",
-            "quotazione": 15,
+            "quotazione": 16,
             "selezionato": 6,
             "squadraA": "Lazio"
         },
@@ -1713,7 +1713,7 @@
             "id": 5637,
             "ruolo": "A",
             "nome": "Davis K.",
-            "quotazione": 11,
+            "quotazione": 10,
             "selezionato": 0,
             "squadraA": "Udinese"
         },
@@ -1738,7 +1738,7 @@
             "id": 5674,
             "ruolo": "C",
             "nome": "Basic",
-            "quotazione": 8,
+            "quotazione": 9,
             "selezionato": 0,
             "squadraA": "Venezia"
         },
@@ -1746,7 +1746,7 @@
             "id": 5675,
             "ruolo": "D",
             "nome": "Theate",
-            "quotazione": 11,
+            "quotazione": 10,
             "selezionato": 0,
             "squadraA": "Bologna"
         },
@@ -1754,7 +1754,7 @@
             "id": 5678,
             "ruolo": "D",
             "nome": "Holm",
-            "quotazione": 4,
+            "quotazione": 3,
             "selezionato": 0,
             "squadraA": "Bologna"
         },
@@ -1779,14 +1779,14 @@
             "ruolo": "C",
             "nome": "Vlasic",
             "quotazione": 9,
-            "selezionato": 3,
+            "selezionato": 2,
             "squadraA": "Torino"
         },
         {
             "id": 5694,
             "ruolo": "A",
             "nome": "Beto",
-            "quotazione": 9,
+            "quotazione": 8,
             "selezionato": 0,
             "squadraA": "Fiorentina"
         },
@@ -1794,7 +1794,7 @@
             "id": 5695,
             "ruolo": "D",
             "nome": "Haps",
-            "quotazione": 5,
+            "quotazione": 4,
             "selezionato": 0,
             "squadraA": "Venezia"
         },
@@ -1802,7 +1802,7 @@
             "id": 5701,
             "ruolo": "D",
             "nome": "Obert",
-            "quotazione": 4,
+            "quotazione": 5,
             "selezionato": 0,
             "squadraA": "Cagliari"
         },
@@ -1827,7 +1827,7 @@
             "id": 5734,
             "ruolo": "A",
             "nome": "Soulè",
-            "quotazione": 25,
+            "quotazione": 26,
             "selezionato": 0,
             "squadraA": "Roma"
         },
@@ -1860,7 +1860,7 @@
             "ruolo": "D",
             "nome": "Ostigard",
             "quotazione": 7,
-            "selezionato": 2,
+            "selezionato": 3,
             "squadraA": "Genoa"
         },
         {
@@ -1891,7 +1891,7 @@
             "id": 5791,
             "ruolo": "C",
             "nome": "Frendrup",
-            "quotazione": 7,
+            "quotazione": 8,
             "selezionato": 0,
             "squadraA": "Genoa"
         },
@@ -1900,7 +1900,7 @@
             "ruolo": "C",
             "nome": "Ederson D.S.",
             "quotazione": 9,
-            "selezionato": 0,
+            "selezionato": 1,
             "squadraA": "Atalanta"
         },
         {
@@ -1908,14 +1908,14 @@
             "ruolo": "C",
             "nome": "Gudmundsson A.",
             "quotazione": 9,
-            "selezionato": 1,
+            "selezionato": 0,
             "squadraA": "Lazio"
         },
         {
             "id": 5812,
             "ruolo": "D",
             "nome": "Terracciano F.",
-            "quotazione": 2,
+            "quotazione": 1,
             "selezionato": 0,
             "squadraA": "Milan"
         },
@@ -1941,14 +1941,14 @@
             "ruolo": "C",
             "nome": "Baldanzi",
             "quotazione": 12,
-            "selezionato": 1,
+            "selezionato": 0,
             "squadraA": "Genoa"
         },
         {
             "id": 5831,
             "ruolo": "D",
             "nome": "Gatti",
-            "quotazione": 10,
+            "quotazione": 9,
             "selezionato": 1,
             "squadraA": "Juventus"
         },
@@ -1956,7 +1956,7 @@
             "id": 5833,
             "ruolo": "D",
             "nome": "Gila",
-            "quotazione": 15,
+            "quotazione": 16,
             "selezionato": 1,
             "squadraA": "Milan"
         },
@@ -1964,7 +1964,7 @@
             "id": 5838,
             "ruolo": "D",
             "nome": "Birindelli",
-            "quotazione": 9,
+            "quotazione": 8,
             "selezionato": 0,
             "squadraA": "Monza"
         },
@@ -1980,7 +1980,7 @@
             "id": 5841,
             "ruolo": "P",
             "nome": "Svilar",
-            "quotazione": 17,
+            "quotazione": 15,
             "selezionato": 2,
             "squadraA": "Roma"
         },
@@ -1988,7 +1988,7 @@
             "id": 5844,
             "ruolo": "C",
             "nome": "Thorstvedt",
-            "quotazione": 6,
+            "quotazione": 8,
             "selezionato": 0,
             "squadraA": "Sassuolo"
         },
@@ -1996,8 +1996,8 @@
             "id": 5850,
             "ruolo": "C",
             "nome": "Lovric",
-            "quotazione": 7,
-            "selezionato": 1,
+            "quotazione": 8,
+            "selezionato": 2,
             "squadraA": "Udinese"
         },
         {
@@ -2012,7 +2012,7 @@
             "id": 5858,
             "ruolo": "C",
             "nome": "Ferguson",
-            "quotazione": 10,
+            "quotazione": 12,
             "selezionato": 0,
             "squadraA": "Bologna"
         },
@@ -2020,7 +2020,7 @@
             "id": 5862,
             "ruolo": "D",
             "nome": "Valeri",
-            "quotazione": 7,
+            "quotazione": 8,
             "selezionato": 0,
             "squadraA": "Parma"
         },
@@ -2053,7 +2053,7 @@
             "id": 5878,
             "ruolo": "C",
             "nome": "Colpani",
-            "quotazione": 8,
+            "quotazione": 7,
             "selezionato": 0,
             "squadraA": "Monza"
         },
@@ -2077,7 +2077,7 @@
             "id": 5885,
             "ruolo": "D",
             "nome": "Dodò",
-            "quotazione": 3,
+            "quotazione": 4,
             "selezionato": 1,
             "squadraA": "Fiorentina"
         },
@@ -2085,7 +2085,7 @@
             "id": 5888,
             "ruolo": "C",
             "nome": "Casadei",
-            "quotazione": 6,
+            "quotazione": 7,
             "selezionato": 0,
             "squadraA": "Torino"
         },
@@ -2093,7 +2093,7 @@
             "id": 5918,
             "ruolo": "A",
             "nome": "Sulemana K.",
-            "quotazione": 2,
+            "quotazione": 1,
             "selezionato": 0,
             "squadraA": "Atalanta"
         },
@@ -2109,8 +2109,8 @@
             "id": 5951,
             "ruolo": "A",
             "nome": "Kolo Muani",
-            "quotazione": 15,
-            "selezionato": 7,
+            "quotazione": 14,
+            "selezionato": 6,
             "squadraA": "Juventus"
         },
         {
@@ -2118,7 +2118,7 @@
             "ruolo": "D",
             "nome": "Spence",
             "quotazione": 6,
-            "selezionato": 4,
+            "selezionato": 5,
             "squadraA": "Inter"
         },
         {
@@ -2134,14 +2134,14 @@
             "ruolo": "A",
             "nome": "De Ketelaere",
             "quotazione": 17,
-            "selezionato": 1,
+            "selezionato": 2,
             "squadraA": "Atalanta"
         },
         {
             "id": 5998,
             "ruolo": "C",
             "nome": "Zerbin",
-            "quotazione": 9,
+            "quotazione": 10,
             "selezionato": 0,
             "squadraA": "Frosinone"
         },
@@ -2149,7 +2149,7 @@
             "id": 6005,
             "ruolo": "C",
             "nome": "Ilkhan",
-            "quotazione": 3,
+            "quotazione": 2,
             "selezionato": 0,
             "squadraA": "Torino"
         },
@@ -2158,14 +2158,14 @@
             "ruolo": "C",
             "nome": "Fazzini",
             "quotazione": 5,
-            "selezionato": 2,
+            "selezionato": 1,
             "squadraA": "Cagliari"
         },
         {
             "id": 6015,
             "ruolo": "C",
             "nome": "Berisha M.",
-            "quotazione": 6,
+            "quotazione": 5,
             "selezionato": 0,
             "squadraA": "Lecce"
         },
@@ -2173,7 +2173,7 @@
             "id": 6020,
             "ruolo": "C",
             "nome": "Ellertsson",
-            "quotazione": 12,
+            "quotazione": 11,
             "selezionato": 0,
             "squadraA": "Genoa"
         },
@@ -2181,7 +2181,7 @@
             "id": 6021,
             "ruolo": "D",
             "nome": "Abankwah",
-            "quotazione": 10,
+            "quotazione": 11,
             "selezionato": 0,
             "squadraA": "Udinese"
         },
@@ -2189,7 +2189,7 @@
             "id": 6024,
             "ruolo": "C",
             "nome": "Sulemana I.",
-            "quotazione": 3,
+            "quotazione": 4,
             "selezionato": 0,
             "squadraA": "Sassuolo"
         },
@@ -2198,7 +2198,7 @@
             "ruolo": "D",
             "nome": "Cabal",
             "quotazione": 6,
-            "selezionato": 10,
+            "selezionato": 4,
             "squadraA": "Juventus"
         },
         {
@@ -2213,7 +2213,7 @@
             "id": 6046,
             "ruolo": "D",
             "nome": "Hien",
-            "quotazione": 2,
+            "quotazione": 1,
             "selezionato": 0,
             "squadraA": "Atalanta"
         },
@@ -2221,7 +2221,7 @@
             "id": 6047,
             "ruolo": "D",
             "nome": "Ehizibue",
-            "quotazione": 8,
+            "quotazione": 7,
             "selezionato": 0,
             "squadraA": "Genoa"
         },
@@ -2229,8 +2229,8 @@
             "id": 6052,
             "ruolo": "A",
             "nome": "Hojlund",
-            "quotazione": 20,
-            "selezionato": 1,
+            "quotazione": 19,
+            "selezionato": 2,
             "squadraA": "Napoli"
         },
         {
@@ -2245,7 +2245,7 @@
             "id": 6060,
             "ruolo": "A",
             "nome": "Laurientè",
-            "quotazione": 15,
+            "quotazione": 14,
             "selezionato": 0,
             "squadraA": "Sassuolo"
         },
@@ -2269,7 +2269,7 @@
             "id": 6149,
             "ruolo": "D",
             "nome": "Carboni F.",
-            "quotazione": 2,
+            "quotazione": 1,
             "selezionato": 0,
             "squadraA": "Parma"
         },
@@ -2277,7 +2277,7 @@
             "id": 6151,
             "ruolo": "C",
             "nome": "Perrone",
-            "quotazione": 8,
+            "quotazione": 9,
             "selezionato": 0,
             "squadraA": "Como"
         },
@@ -2286,14 +2286,14 @@
             "ruolo": "A",
             "nome": "Vitinha O.",
             "quotazione": 5,
-            "selezionato": 0,
+            "selezionato": 1,
             "squadraA": "Genoa"
         },
         {
             "id": 6170,
             "ruolo": "C",
             "nome": "Gineitis",
-            "quotazione": 6,
+            "quotazione": 8,
             "selezionato": 0,
             "squadraA": "Torino"
         },
@@ -2319,7 +2319,7 @@
             "ruolo": "C",
             "nome": "Belahyane",
             "quotazione": 12,
-            "selezionato": 4,
+            "selezionato": 1,
             "squadraA": "Lazio"
         },
         {
@@ -2334,8 +2334,8 @@
             "id": 6204,
             "ruolo": "A",
             "nome": "Kvernadze",
-            "quotazione": 18,
-            "selezionato": 5,
+            "quotazione": 17,
+            "selezionato": 2,
             "squadraA": "Frosinone"
         },
         {
@@ -2374,15 +2374,15 @@
             "id": 6217,
             "ruolo": "D",
             "nome": "Bisseck",
-            "quotazione": 13,
-            "selezionato": 2,
+            "quotazione": 12,
+            "selezionato": 1,
             "squadraA": "Inter"
         },
         {
             "id": 6218,
             "ruolo": "C",
             "nome": "Oristanio",
-            "quotazione": 4,
+            "quotazione": 3,
             "selezionato": 0,
             "squadraA": "Torino"
         },
@@ -2414,8 +2414,8 @@
             "id": 6238,
             "ruolo": "D",
             "nome": "Oyono A.",
-            "quotazione": 13,
-            "selezionato": 1,
+            "quotazione": 14,
+            "selezionato": 2,
             "squadraA": "Frosinone"
         },
         {
@@ -2465,7 +2465,7 @@
             "id": 6248,
             "ruolo": "P",
             "nome": "Stankovic F.",
-            "quotazione": 10,
+            "quotazione": 12,
             "selezionato": 0,
             "squadraA": "Venezia"
         },
@@ -2474,7 +2474,7 @@
             "ruolo": "C",
             "nome": "Folorunsho",
             "quotazione": 2,
-            "selezionato": 4,
+            "selezionato": 3,
             "squadraA": "Monza"
         },
         {
@@ -2499,7 +2499,7 @@
             "ruolo": "C",
             "nome": "Ndour",
             "quotazione": 5,
-            "selezionato": 1,
+            "selezionato": 5,
             "squadraA": "Fiorentina"
         },
         {
@@ -2522,7 +2522,7 @@
             "id": 6344,
             "ruolo": "P",
             "nome": "Sanchez Ro.",
-            "quotazione": 6,
+            "quotazione": 5,
             "selezionato": 1,
             "squadraA": "Como"
         },
@@ -2530,39 +2530,39 @@
             "id": 6372,
             "ruolo": "C",
             "nome": "Moreira",
-            "quotazione": 22,
-            "selezionato": 6,
+            "quotazione": 23,
+            "selezionato": 9,
             "squadraA": "Milan"
         },
         {
             "id": 6397,
             "ruolo": "A",
             "nome": "Ramos G.",
-            "quotazione": 18,
-            "selezionato": 10,
+            "quotazione": 16,
+            "selezionato": 7,
             "squadraA": "Milan"
         },
         {
             "id": 6398,
             "ruolo": "C",
             "nome": "Isaksen",
-            "quotazione": 22,
-            "selezionato": 0,
+            "quotazione": 23,
+            "selezionato": 5,
             "squadraA": "Lazio"
         },
         {
             "id": 6403,
             "ruolo": "P",
             "nome": "Christensen O.",
-            "quotazione": 3,
-            "selezionato": 2,
+            "quotazione": 2,
+            "selezionato": 1,
             "squadraA": "Fiorentina"
         },
         {
             "id": 6410,
             "ruolo": "C",
             "nome": "Kaba",
-            "quotazione": 2,
+            "quotazione": 1,
             "selezionato": 4,
             "squadraA": "Lecce"
         },
@@ -2596,16 +2596,16 @@
             "id": 6434,
             "ruolo": "A",
             "nome": "Yildiz",
-            "quotazione": 11,
-            "selezionato": 1,
+            "quotazione": 10,
+            "selezionato": 4,
             "squadraA": "Juventus"
         },
         {
             "id": 6435,
             "ruolo": "A",
             "nome": "Krstovic",
-            "quotazione": 29,
-            "selezionato": 0,
+            "quotazione": 30,
+            "selezionato": 4,
             "squadraA": "Atalanta"
         },
         {
@@ -2620,7 +2620,7 @@
             "id": 6482,
             "ruolo": "P",
             "nome": "Mandas",
-            "quotazione": 18,
+            "quotazione": 19,
             "selezionato": 0,
             "squadraA": "Lazio"
         },
@@ -2629,14 +2629,14 @@
             "ruolo": "D",
             "nome": "Kristensen T.",
             "quotazione": 3,
-            "selezionato": 1,
+            "selezionato": 2,
             "squadraA": "Atalanta"
         },
         {
             "id": 6495,
             "ruolo": "D",
             "nome": "Comuzzo",
-            "quotazione": 10,
+            "quotazione": 9,
             "selezionato": 2,
             "squadraA": "Torino"
         },
@@ -2652,8 +2652,8 @@
             "id": 6503,
             "ruolo": "C",
             "nome": "Stankovic A.",
-            "quotazione": 1,
-            "selezionato": 3,
+            "quotazione": 2,
+            "selezionato": 5,
             "squadraA": "Inter"
         },
         {
@@ -2685,7 +2685,7 @@
             "id": 6530,
             "ruolo": "A",
             "nome": "Ghedjemis",
-            "quotazione": 20,
+            "quotazione": 22,
             "selezionato": 0,
             "squadraA": "Frosinone"
         },
@@ -2693,15 +2693,15 @@
             "id": 6531,
             "ruolo": "D",
             "nome": "Jimenez A.",
-            "quotazione": 15,
-            "selezionato": 3,
+            "quotazione": 14,
+            "selezionato": 2,
             "squadraA": "Fiorentina"
         },
         {
             "id": 6534,
             "ruolo": "P",
             "nome": "Perri",
-            "quotazione": 9,
+            "quotazione": 8,
             "selezionato": 0,
             "squadraA": "Torino"
         },
@@ -2709,7 +2709,7 @@
             "id": 6537,
             "ruolo": "D",
             "nome": "Goglichidze",
-            "quotazione": 11,
+            "quotazione": 10,
             "selezionato": 0,
             "squadraA": "Monza"
         },
@@ -2725,8 +2725,8 @@
             "id": 6556,
             "ruolo": "A",
             "nome": "Noslin",
-            "quotazione": 22,
-            "selezionato": 0,
+            "quotazione": 23,
+            "selezionato": 1,
             "squadraA": "Lazio"
         },
         {
@@ -2741,7 +2741,7 @@
             "id": 6572,
             "ruolo": "A",
             "nome": "Castro S.",
-            "quotazione": 16,
+            "quotazione": 15,
             "selezionato": 2,
             "squadraA": "Roma"
         },
@@ -2757,7 +2757,7 @@
             "id": 6593,
             "ruolo": "C",
             "nome": "Akinsanmiro",
-            "quotazione": 8,
+            "quotazione": 7,
             "selezionato": 0,
             "squadraA": "Monza"
         },
@@ -2790,7 +2790,7 @@
             "id": 6629,
             "ruolo": "C",
             "nome": "Dele-Bashiru",
-            "quotazione": 12,
+            "quotazione": 11,
             "selezionato": 0,
             "squadraA": "Lazio"
         },
@@ -2798,7 +2798,7 @@
             "id": 6631,
             "ruolo": "D",
             "nome": "Ghilardi",
-            "quotazione": 9,
+            "quotazione": 11,
             "selezionato": 0,
             "squadraA": "Roma"
         },
@@ -2807,7 +2807,7 @@
             "ruolo": "D",
             "nome": "Gaspar K.",
             "quotazione": 3,
-            "selezionato": 0,
+            "selezionato": 1,
             "squadraA": "Lecce"
         },
         {
@@ -2815,7 +2815,7 @@
             "ruolo": "D",
             "nome": "Marin R.",
             "quotazione": 5,
-            "selezionato": 8,
+            "selezionato": 2,
             "squadraA": "Napoli"
         },
         {
@@ -2856,7 +2856,7 @@
             "id": 6646,
             "ruolo": "A",
             "nome": "Adams C.",
-            "quotazione": 20,
+            "quotazione": 22,
             "selezionato": 0,
             "squadraA": "Torino"
         },
@@ -2880,8 +2880,8 @@
             "id": 6660,
             "ruolo": "D",
             "nome": "Marcandalli",
-            "quotazione": 4,
-            "selezionato": 3,
+            "quotazione": 5,
+            "selezionato": 4,
             "squadraA": "Genoa"
         },
         {
@@ -2889,7 +2889,7 @@
             "ruolo": "P",
             "nome": "Corvi",
             "quotazione": 4,
-            "selezionato": 2,
+            "selezionato": 0,
             "squadraA": "Parma"
         },
         {
@@ -2905,7 +2905,7 @@
             "id": 6664,
             "ruolo": "D",
             "nome": "Delprato",
-            "quotazione": 5,
+            "quotazione": 6,
             "selezionato": 0,
             "squadraA": "Parma"
         },
@@ -2921,7 +2921,7 @@
             "id": 6669,
             "ruolo": "A",
             "nome": "Bonny",
-            "quotazione": 13,
+            "quotazione": 14,
             "selezionato": 2,
             "squadraA": "Inter"
         },
@@ -2962,7 +2962,7 @@
             "ruolo": "C",
             "nome": "Adzic",
             "quotazione": 11,
-            "selezionato": 6,
+            "selezionato": 1,
             "squadraA": "Sassuolo"
         },
         {
@@ -2985,8 +2985,8 @@
             "id": 6681,
             "ruolo": "D",
             "nome": "Sagrado",
-            "quotazione": 5,
-            "selezionato": 1,
+            "quotazione": 4,
+            "selezionato": 0,
             "squadraA": "Venezia"
         },
         {
@@ -3026,7 +3026,7 @@
             "id": 6752,
             "ruolo": "A",
             "nome": "Woltemade",
-            "quotazione": 22,
+            "quotazione": 24,
             "selezionato": 0,
             "squadraA": "Juventus"
         },
@@ -3035,7 +3035,7 @@
             "ruolo": "D",
             "nome": "Kelly L.",
             "quotazione": 4,
-            "selezionato": 1,
+            "selezionato": 0,
             "squadraA": "Juventus"
         },
         {
@@ -3075,7 +3075,7 @@
             "id": 6815,
             "ruolo": "C",
             "nome": "Fadera",
-            "quotazione": 6,
+            "quotazione": 5,
             "selezionato": 0,
             "squadraA": "Cagliari"
         },
@@ -3084,7 +3084,7 @@
             "ruolo": "D",
             "nome": "Hainaut",
             "quotazione": 17,
-            "selezionato": 3,
+            "selezionato": 2,
             "squadraA": "Venezia"
         },
         {
@@ -3092,7 +3092,7 @@
             "ruolo": "A",
             "nome": "Ekhator",
             "quotazione": 2,
-            "selezionato": 1,
+            "selezionato": 5,
             "squadraA": "Juventus"
         },
         {
@@ -3116,7 +3116,7 @@
             "ruolo": "A",
             "nome": "Neres",
             "quotazione": 3,
-            "selezionato": 2,
+            "selezionato": 1,
             "squadraA": "Napoli"
         },
         {
@@ -3131,15 +3131,15 @@
             "id": 6844,
             "ruolo": "C",
             "nome": "Rowe",
-            "quotazione": 6,
-            "selezionato": 2,
+            "quotazione": 7,
+            "selezionato": 5,
             "squadraA": "Atalanta"
         },
         {
             "id": 6867,
             "ruolo": "D",
             "nome": "Valle",
-            "quotazione": 6,
+            "quotazione": 8,
             "selezionato": 0,
             "squadraA": "Como"
         },
@@ -3147,8 +3147,8 @@
             "id": 6869,
             "ruolo": "D",
             "nome": "Ramon",
-            "quotazione": 20,
-            "selezionato": 1,
+            "quotazione": 22,
+            "selezionato": 2,
             "squadraA": "Como"
         },
         {
@@ -3156,7 +3156,7 @@
             "ruolo": "C",
             "nome": "Paz N.",
             "quotazione": 29,
-            "selezionato": 7,
+            "selezionato": 9,
             "squadraA": "Como"
         },
         {
@@ -3172,7 +3172,7 @@
             "ruolo": "C",
             "nome": "Conceicao",
             "quotazione": 13,
-            "selezionato": 7,
+            "selezionato": 8,
             "squadraA": "Juventus"
         },
         {
@@ -3204,7 +3204,7 @@
             "id": 6893,
             "ruolo": "D",
             "nome": "Kempf",
-            "quotazione": 8,
+            "quotazione": 7,
             "selezionato": 0,
             "squadraA": "Como"
         },
@@ -3237,14 +3237,14 @@
             "ruolo": "C",
             "nome": "Hasa",
             "quotazione": 4,
-            "selezionato": 1,
+            "selezionato": 0,
             "squadraA": "Frosinone"
         },
         {
             "id": 6904,
             "ruolo": "A",
             "nome": "Yeboah J.",
-            "quotazione": 8,
+            "quotazione": 7,
             "selezionato": 0,
             "squadraA": "Venezia"
         },
@@ -3278,14 +3278,14 @@
             "ruolo": "D",
             "nome": "Palma",
             "quotazione": 5,
-            "selezionato": 2,
+            "selezionato": 0,
             "squadraA": "Udinese"
         },
         {
             "id": 6956,
             "ruolo": "D",
             "nome": "Solet",
-            "quotazione": 7,
+            "quotazione": 6,
             "selezionato": 3,
             "squadraA": "Udinese"
         },
@@ -3301,7 +3301,7 @@
             "id": 6967,
             "ruolo": "A",
             "nome": "Diao",
-            "quotazione": 12,
+            "quotazione": 13,
             "selezionato": 1,
             "squadraA": "Como"
         },
@@ -3360,14 +3360,14 @@
             "ruolo": "D",
             "nome": "Tiago Gabriel",
             "quotazione": 11,
-            "selezionato": 1,
+            "selezionato": 0,
             "squadraA": "Lecce"
         },
         {
             "id": 6990,
             "ruolo": "D",
             "nome": "Veiga D.",
-            "quotazione": 6,
+            "quotazione": 5,
             "selezionato": 0,
             "squadraA": "Lecce"
         },
@@ -3383,8 +3383,8 @@
             "id": 7001,
             "ruolo": "A",
             "nome": "N'Dri",
-            "quotazione": 11,
-            "selezionato": 2,
+            "quotazione": 10,
+            "selezionato": 1,
             "squadraA": "Lecce"
         },
         {
@@ -3400,7 +3400,7 @@
             "id": 7012,
             "ruolo": "D",
             "nome": "Provstgaard",
-            "quotazione": 12,
+            "quotazione": 13,
             "selezionato": 2,
             "squadraA": "Lazio"
         },
@@ -3409,7 +3409,7 @@
             "ruolo": "D",
             "nome": "Smolcic I.",
             "quotazione": 4,
-            "selezionato": 0,
+            "selezionato": 1,
             "squadraA": "Como"
         },
         {
@@ -3417,7 +3417,7 @@
             "ruolo": "A",
             "nome": "Douvikas",
             "quotazione": 29,
-            "selezionato": 3,
+            "selezionato": 7,
             "squadraA": "Como"
         },
         {
@@ -3442,7 +3442,7 @@
             "ruolo": "C",
             "nome": "Bakola",
             "quotazione": 11,
-            "selezionato": 1,
+            "selezionato": 0,
             "squadraA": "Sassuolo"
         },
         {
@@ -3473,7 +3473,7 @@
             "id": 7069,
             "ruolo": "D",
             "nome": "Fortini",
-            "quotazione": 6,
+            "quotazione": 5,
             "selezionato": 0,
             "squadraA": "Torino"
         },
@@ -3482,7 +3482,7 @@
             "ruolo": "C",
             "nome": "Sucic P.",
             "quotazione": 16,
-            "selezionato": 1,
+            "selezionato": 2,
             "squadraA": "Inter"
         },
         {
@@ -3490,15 +3490,15 @@
             "ruolo": "A",
             "nome": "Esposito F.P.",
             "quotazione": 28,
-            "selezionato": 3,
+            "selezionato": 5,
             "squadraA": "Inter"
         },
         {
             "id": 7078,
             "ruolo": "C",
             "nome": "Mastantuono",
-            "quotazione": 19,
-            "selezionato": 10,
+            "quotazione": 17,
+            "selezionato": 7,
             "squadraA": "Fiorentina"
         },
         {
@@ -3514,7 +3514,7 @@
             "ruolo": "A",
             "nome": "Lang",
             "quotazione": 15,
-            "selezionato": 2,
+            "selezionato": 0,
             "squadraA": "Napoli"
         },
         {
@@ -3529,8 +3529,8 @@
             "id": 7126,
             "ruolo": "C",
             "nome": "Baturina",
-            "quotazione": 20,
-            "selezionato": 8,
+            "quotazione": 19,
+            "selezionato": 5,
             "squadraA": "Como"
         },
         {
@@ -3554,7 +3554,7 @@
             "id": 7129,
             "ruolo": "C",
             "nome": "Rodriguez Je.",
-            "quotazione": 5,
+            "quotazione": 4,
             "selezionato": 0,
             "squadraA": "Como"
         },
@@ -3562,23 +3562,23 @@
             "id": 7131,
             "ruolo": "D",
             "nome": "Floriani Mussolini",
-            "quotazione": 12,
-            "selezionato": 4,
+            "quotazione": 13,
+            "selezionato": 6,
             "squadraA": "Lazio"
         },
         {
             "id": 7138,
             "ruolo": "C",
             "nome": "Ordonez C.",
-            "quotazione": 3,
-            "selezionato": 0,
+            "quotazione": 4,
+            "selezionato": 1,
             "squadraA": "Parma"
         },
         {
             "id": 7146,
             "ruolo": "C",
             "nome": "Tourè I.",
-            "quotazione": 3,
+            "quotazione": 6,
             "selezionato": 0,
             "squadraA": "Monza"
         },
@@ -3669,16 +3669,16 @@
             "id": 7175,
             "ruolo": "D",
             "nome": "Joao Mario",
-            "quotazione": 7,
-            "selezionato": 0,
+            "quotazione": 6,
+            "selezionato": 1,
             "squadraA": "Fiorentina"
         },
         {
             "id": 7181,
             "ruolo": "D",
             "nome": "Wesley",
-            "quotazione": 22,
-            "selezionato": 8,
+            "quotazione": 21,
+            "selezionato": 5,
             "squadraA": "Roma"
         },
         {
@@ -3701,7 +3701,7 @@
             "id": 7198,
             "ruolo": "C",
             "nome": "Piotrowski",
-            "quotazione": 8,
+            "quotazione": 7,
             "selezionato": 0,
             "squadraA": "Udinese"
         },
@@ -3709,7 +3709,7 @@
             "id": 7202,
             "ruolo": "D",
             "nome": "Ndiaye",
-            "quotazione": 2,
+            "quotazione": 3,
             "selezionato": 0,
             "squadraA": "Parma"
         },
@@ -3717,7 +3717,7 @@
             "id": 7203,
             "ruolo": "C",
             "nome": "Jashari",
-            "quotazione": 12,
+            "quotazione": 11,
             "selezionato": 0,
             "squadraA": "Milan"
         },
@@ -3725,7 +3725,7 @@
             "id": 7208,
             "ruolo": "C",
             "nome": "Miller L.",
-            "quotazione": 3,
+            "quotazione": 2,
             "selezionato": 0,
             "squadraA": "Udinese"
         },
@@ -3752,7 +3752,7 @@
             "ruolo": "D",
             "nome": "Heggem",
             "quotazione": 4,
-            "selezionato": 2,
+            "selezionato": 0,
             "squadraA": "Bologna"
         },
         {
@@ -3768,14 +3768,14 @@
             "ruolo": "D",
             "nome": "Bernasconi",
             "quotazione": 4,
-            "selezionato": 2,
+            "selezionato": 1,
             "squadraA": "Atalanta"
         },
         {
             "id": 7220,
             "ruolo": "D",
             "nome": "Belghali",
-            "quotazione": 14,
+            "quotazione": 13,
             "selezionato": 0,
             "squadraA": "Torino"
         },
@@ -3800,15 +3800,15 @@
             "ruolo": "D",
             "nome": "Troilo",
             "quotazione": 5,
-            "selezionato": 2,
+            "selezionato": 3,
             "squadraA": "Parma"
         },
         {
             "id": 7238,
             "ruolo": "D",
             "nome": "Kouadio",
-            "quotazione": 8,
-            "selezionato": 5,
+            "quotazione": 9,
+            "selezionato": 3,
             "squadraA": "Monza"
         },
         {
@@ -3864,7 +3864,7 @@
             "id": 7260,
             "ruolo": "D",
             "nome": "Ziolkowski",
-            "quotazione": 4,
+            "quotazione": 6,
             "selezionato": 0,
             "squadraA": "Monza"
         },
@@ -3896,7 +3896,7 @@
             "id": 7276,
             "ruolo": "C",
             "nome": "Cremaschi",
-            "quotazione": 2,
+            "quotazione": 3,
             "selezionato": 0,
             "squadraA": "Parma"
         },
@@ -3905,7 +3905,7 @@
             "ruolo": "D",
             "nome": "Valdepenas",
             "quotazione": 5,
-            "selezionato": 4,
+            "selezionato": 1,
             "squadraA": "Fiorentina"
         },
         {
@@ -3945,8 +3945,8 @@
             "id": 7314,
             "ruolo": "C",
             "nome": "Taylor K.",
-            "quotazione": 18,
-            "selezionato": 0,
+            "quotazione": 19,
+            "selezionato": 1,
             "squadraA": "Lazio"
         },
         {
@@ -4001,7 +4001,7 @@
             "id": 7332,
             "ruolo": "P",
             "nome": "Bijlow",
-            "quotazione": 9,
+            "quotazione": 8,
             "selezionato": 0,
             "squadraA": "Genoa"
         },
@@ -4034,8 +4034,8 @@
             "id": 7342,
             "ruolo": "A",
             "nome": "Elphege",
-            "quotazione": 6,
-            "selezionato": 1,
+            "quotazione": 9,
+            "selezionato": 3,
             "squadraA": "Parma"
         },
         {
@@ -4092,7 +4092,7 @@
             "id": 7357,
             "ruolo": "C",
             "nome": "Lahdo",
-            "quotazione": 3,
+            "quotazione": 2,
             "selezionato": 0,
             "squadraA": "Como"
         },
@@ -4167,7 +4167,7 @@
             "id": 7411,
             "ruolo": "P",
             "nome": "Daffara",
-            "quotazione": 8,
+            "quotazione": 11,
             "selezionato": 0,
             "squadraA": "Parma"
         },
@@ -4207,7 +4207,7 @@
             "id": 7436,
             "ruolo": "C",
             "nome": "Alajbegovic",
-            "quotazione": 15,
+            "quotazione": 14,
             "selezionato": 4,
             "squadraA": "Juventus"
         },
@@ -4215,7 +4215,7 @@
             "id": 7449,
             "ruolo": "A",
             "nome": "Rrahmani Al.",
-            "quotazione": 3,
+            "quotazione": 2,
             "selezionato": 0,
             "squadraA": "Venezia"
         },
@@ -4240,7 +4240,7 @@
             "ruolo": "C",
             "nome": "El Azzouzi A.",
             "quotazione": 1,
-            "selezionato": 1,
+            "selezionato": 0,
             "squadraA": "Frosinone"
         },
         {
@@ -4296,7 +4296,7 @@
             "id": 7469,
             "ruolo": "D",
             "nome": "Bracaglia",
-            "quotazione": 12,
+            "quotazione": 11,
             "selezionato": 0,
             "squadraA": "Frosinone"
         },
@@ -4322,7 +4322,7 @@
             "id": 7472,
             "ruolo": "C",
             "nome": "Calò",
-            "quotazione": 22,
+            "quotazione": 23,
             "selezionato": 5,
             "squadraA": "Frosinone"
         },
@@ -4411,8 +4411,8 @@
             "id": 7485,
             "ruolo": "D",
             "nome": "Mangas",
-            "quotazione": 15,
-            "selezionato": 3,
+            "quotazione": 16,
+            "selezionato": 5,
             "squadraA": "Monza"
         },
         {
@@ -4420,7 +4420,7 @@
             "ruolo": "A",
             "nome": "Varela G.",
             "quotazione": 25,
-            "selezionato": 5,
+            "selezionato": 6,
             "squadraA": "Monza"
         },
         {
@@ -4451,7 +4451,7 @@
             "id": 7529,
             "ruolo": "D",
             "nome": "Koulierakis",
-            "quotazione": 5,
+            "quotazione": 4,
             "selezionato": 0,
             "squadraA": "Roma"
         },
@@ -4492,7 +4492,7 @@
             "ruolo": "C",
             "nome": "Fitz-Jim",
             "quotazione": 9,
-            "selezionato": 4,
+            "selezionato": 0,
             "squadraA": "Torino"
         },
         {
@@ -4508,7 +4508,7 @@
             "ruolo": "D",
             "nome": "Mitaj",
             "quotazione": 3,
-            "selezionato": 0,
+            "selezionato": 1,
             "squadraA": "Genoa"
         },
         {
@@ -4540,7 +4540,7 @@
             "id": 7546,
             "ruolo": "A",
             "nome": "Robinson J.",
-            "quotazione": 17,
+            "quotazione": 18,
             "selezionato": 0,
             "squadraA": "Monza"
         },
@@ -4548,7 +4548,7 @@
             "id": 7547,
             "ruolo": "A",
             "nome": "Kevin Carlos",
-            "quotazione": 5,
+            "quotazione": 4,
             "selezionato": 0,
             "squadraA": "Cagliari"
         },
@@ -4572,7 +4572,7 @@
             "id": 7551,
             "ruolo": "C",
             "nome": "Schmid",
-            "quotazione": 20,
+            "quotazione": 22,
             "selezionato": 0,
             "squadraA": "Frosinone"
         },
@@ -4596,7 +4596,7 @@
             "id": 7556,
             "ruolo": "C",
             "nome": "Mora",
-            "quotazione": 27,
+            "quotazione": 26,
             "selezionato": 1,
             "squadraA": "Roma"
         },
@@ -4621,7 +4621,7 @@
             "ruolo": "A",
             "nome": "Lontani",
             "quotazione": 14,
-            "selezionato": 7,
+            "selezionato": 1,
             "squadraA": "Parma"
         },
         {
@@ -4636,7 +4636,7 @@
             "id": 7564,
             "ruolo": "D",
             "nome": "Leysen F.",
-            "quotazione": 7,
+            "quotazione": 6,
             "selezionato": 0,
             "squadraA": "Sassuolo"
         },
@@ -4668,8 +4668,8 @@
             "id": 7573,
             "ruolo": "D",
             "nome": "Cinquegrano",
-            "quotazione": 5,
-            "selezionato": 1,
+            "quotazione": 4,
+            "selezionato": 0,
             "squadraA": "Sassuolo"
         },
         {
@@ -4700,7 +4700,7 @@
             "id": 7580,
             "ruolo": "D",
             "nome": "Sutalo J.",
-            "quotazione": 6,
+            "quotazione": 5,
             "selezionato": 0,
             "squadraA": "Lazio"
         },
@@ -4708,8 +4708,8 @@
             "id": 7599,
             "ruolo": "D",
             "nome": "Lulli",
-            "quotazione": 12,
-            "selezionato": 1,
+            "quotazione": 13,
+            "selezionato": 5,
             "squadraA": "Roma"
         },
         {
@@ -4717,7 +4717,7 @@
             "ruolo": "A",
             "nome": "Osmajic",
             "quotazione": 20,
-            "selezionato": 0,
+            "selezionato": 2,
             "squadraA": "Genoa"
         },
         {
@@ -4781,7 +4781,7 @@
             "ruolo": "A",
             "nome": "Bobcek",
             "quotazione": 12,
-            "selezionato": 0,
+            "selezionato": 2,
             "squadraA": "Frosinone"
         },
         {
@@ -4812,7 +4812,7 @@
             "id": 7620,
             "ruolo": "A",
             "nome": "Zeballos",
-            "quotazione": 8,
+            "quotazione": 9,
             "selezionato": 0,
             "squadraA": "Monza"
         },
@@ -4852,8 +4852,8 @@
             "id": 7625,
             "ruolo": "C",
             "nome": "Goncalves P.",
-            "quotazione": 11,
-            "selezionato": 1,
+            "quotazione": 10,
+            "selezionato": 0,
             "squadraA": "Fiorentina"
         },
         {
@@ -4861,7 +4861,7 @@
             "ruolo": "P",
             "nome": "Pompei",
             "quotazione": 1,
-            "selezionato": 0,
+            "selezionato": 1,
             "squadraA": "Atalanta"
         },
         {
@@ -4869,7 +4869,7 @@
             "ruolo": "A",
             "nome": "Enem",
             "quotazione": 2,
-            "selezionato": 4,
+            "selezionato": 2,
             "squadraA": "Bologna"
         },
         {
@@ -4917,7 +4917,7 @@
             "ruolo": "D",
             "nome": "Grandu",
             "squadraA": "Cagliari",
-            "quotazione": 1,
+            "quotazione": 2,
             "selezionato": 0
         }
     ]

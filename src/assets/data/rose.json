@@ -27,9 +27,10 @@
           ],
           "d1": [
             {
-              "id": 7238,
-              "nome": "Kouadio",
-              "costo": 3
+              "id": 7599,
+              "nome": "Lulli",
+              "costo": 12,
+              "statoM": 2
             }
           ],
           "d2": [
@@ -65,17 +66,18 @@
           ],
           "d6": [
             {
-              "id": 4159,
-              "nome": "Akanji",
-              "costo": 16
-            }
-          ],
-          "d7": [
-            {
               "id": 2788,
               "nome": "Bremer",
               "costo": 17,
               "statoM": 1
+            }
+          ],
+          "d7": [
+            {
+              "id": 554,
+              "nome": "Zappacosta",
+              "costo": 4,
+              "statoM": 2
             }
           ],
           "d8": [
@@ -95,26 +97,20 @@
           ],
           "c2": [
             {
-              "id": 7456,
-              "nome": "El Azzouzi A.",
-              "costo": 1
-            }
-          ],
-          "c3": [
-            {
-              "id": 7126,
-              "nome": "Baturina",
-              "costo": 19
-            }
-          ],
-          "c4": [
-            {
               "id": 6680,
               "nome": "Karlstrom",
               "costo": 6
             }
           ],
-          "c5": [
+          "c3": [
+            {
+              "id": 6372,
+              "nome": "Moreira",
+              "costo": 22,
+              "statoM": 2
+            }
+          ],
+          "c4": [
             {
               "id": 6252,
               "nome": "Folorunsho",
@@ -122,61 +118,71 @@
               "statoM": 1
             }
           ],
-          "c6": [
+          "c5": [
             {
               "id": 5457,
               "nome": "Maleh",
               "costo": 2
             }
           ],
+          "c6": [
+            {
+              "id": 4777,
+              "nome": "McTominay",
+              "costo": 19,
+              "statoM": 2
+            }
+          ],
           "c7": [
+            {
+              "id": 4349,
+              "nome": "Nicolussi Caviglia",
+              "costo": 2,
+              "statoM": 2
+            }
+          ],
+          "c8": [
             {
               "id": 2848,
               "nome": "Frattesi",
               "costo": 7
             }
           ],
-          "c8": [
-            {
-              "id": 2194,
-              "nome": "Calhanoglu",
-              "costo": 27
-            }
-          ],
           "a1": [
-            {
-              "id": 7561,
-              "nome": "Lontani",
-              "costo": 6,
-              "statoM": 1
-            }
-          ],
-          "a2": [
             {
               "id": 7523,
               "nome": "Varela G.",
               "costo": 3
             }
           ],
+          "a2": [
+            {
+              "id": 7342,
+              "nome": "Elphege",
+              "costo": 6,
+              "statoM": 2
+            }
+          ],
           "a3": [
+            {
+              "id": 7017,
+              "nome": "Douvikas",
+              "costo": 29,
+              "statoM": 2
+            }
+          ],
+          "a4": [
             {
               "id": 5951,
               "nome": "Kolo Muani",
               "costo": 26
             }
           ],
-          "a4": [
+          "a5": [
             {
               "id": 5585,
               "nome": "Malen",
               "costo": 34
-            }
-          ],
-          "a5": [
-            {
-              "id": 4896,
-              "nome": "Maldini",
-              "costo": 5
             }
           ],
           "a6": [
@@ -237,6 +243,55 @@
           "ruolo": "a",
           "costo": 11,
           "svincolatoM": 1
+        },
+        {
+          "id": 7238,
+          "nome": "Kouadio",
+          "ruolo": "d",
+          "costo": 3,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4159,
+          "nome": "Akanji",
+          "ruolo": "d",
+          "costo": 16,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7456,
+          "nome": "El Azzouzi A.",
+          "ruolo": "c",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7126,
+          "nome": "Baturina",
+          "ruolo": "c",
+          "costo": 19,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2194,
+          "nome": "Calhanoglu",
+          "ruolo": "c",
+          "costo": 27,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7561,
+          "nome": "Lontani",
+          "ruolo": "a",
+          "costo": 6,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4896,
+          "nome": "Maldini",
+          "ruolo": "a",
+          "costo": 5,
+          "svincolatoM": 2
         }
       ]
     },
@@ -267,30 +322,32 @@
           ],
           "d1": [
             {
-              "id": 7294,
-              "nome": "Valdepenas",
-              "costo": 6
-            }
-          ],
-          "d2": [
-            {
               "id": 7268,
               "nome": "Rodriguez Ju.",
               "costo": 6,
               "statoM": 1
             }
           ],
+          "d2": [
+            {
+              "id": 7235,
+              "nome": "Troilo",
+              "costo": 5,
+              "statoM": 2
+            }
+          ],
           "d3": [
             {
-              "id": 6985,
-              "nome": "Candè",
-              "costo": 3
+              "id": 7131,
+              "nome": "Floriani Mussolini",
+              "costo": 12,
+              "statoM": 2
             }
           ],
           "d4": [
             {
-              "id": 6821,
-              "nome": "Hainaut",
+              "id": 6985,
+              "nome": "Candè",
               "costo": 3
             }
           ],
@@ -326,39 +383,40 @@
           ],
           "c1": [
             {
-              "id": 7126,
-              "nome": "Baturina",
-              "costo": 21,
-              "statoM": 1
+              "id": 7070,
+              "nome": "Sucic P.",
+              "costo": 16,
+              "statoM": 2
             }
           ],
           "c2": [
-            {
-              "id": 6677,
-              "nome": "Adzic",
-              "costo": 11,
-              "statoM": 1
-            }
-          ],
-          "c3": [
             {
               "id": 6191,
               "nome": "Belahyane",
               "costo": 1
             }
           ],
-          "c4": [
+          "c3": [
             {
               "id": 4911,
               "nome": "Douglas Luiz",
               "costo": 4
             }
           ],
+          "c4": [
+            {
+              "id": 4260,
+              "nome": "Winks",
+              "costo": 6,
+              "statoM": 2
+            }
+          ],
           "c5": [
             {
-              "id": 4199,
-              "nome": "Loftus-Cheek",
-              "costo": 4
+              "id": 4220,
+              "nome": "Zambo Anguissa",
+              "costo": 8,
+              "statoM": 2
             }
           ],
           "c6": [
@@ -384,9 +442,10 @@
           ],
           "a1": [
             {
-              "id": 7001,
-              "nome": "N'Dri",
-              "costo": 3
+              "id": 7071,
+              "nome": "Esposito F.P.",
+              "costo": 28,
+              "statoM": 2
             }
           ],
           "a2": [
@@ -406,9 +465,10 @@
           ],
           "a4": [
             {
-              "id": 6052,
-              "nome": "Hojlund",
-              "costo": 28
+              "id": 6434,
+              "nome": "Yildiz",
+              "costo": 11,
+              "statoM": 2
             }
           ],
           "a5": [
@@ -477,6 +537,55 @@
           "ruolo": "a",
           "costo": 5,
           "svincolatoM": 1
+        },
+        {
+          "id": 7294,
+          "nome": "Valdepenas",
+          "ruolo": "d",
+          "costo": 6,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6821,
+          "nome": "Hainaut",
+          "ruolo": "d",
+          "costo": 3,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7126,
+          "nome": "Baturina",
+          "ruolo": "c",
+          "costo": 21,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6677,
+          "nome": "Adzic",
+          "ruolo": "c",
+          "costo": 11,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4199,
+          "nome": "Loftus-Cheek",
+          "ruolo": "c",
+          "costo": 4,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7001,
+          "nome": "N'Dri",
+          "ruolo": "a",
+          "costo": 3,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6052,
+          "nome": "Hojlund",
+          "ruolo": "a",
+          "costo": 28,
+          "svincolatoM": 2
         }
       ]
     },
@@ -486,9 +595,10 @@
         {
           "p1": [
             {
-              "id": 6403,
-              "nome": "Christensen O.",
-              "costo": 1
+              "id": 4964,
+              "nome": "Vicario",
+              "costo": 13,
+              "statoM": 2
             }
           ],
           "p2": [
@@ -500,52 +610,54 @@
           ],
           "p3": [
             {
-              "id": 2521,
-              "nome": "De Gea",
-              "costo": 13
+              "id": 283,
+              "nome": "Neto",
+              "costo": 1,
+              "statoM": 2
             }
           ],
           "d1": [
+            {
+              "id": 7599,
+              "nome": "Lulli",
+              "costo": 12,
+              "statoM": 2
+            }
+          ],
+          "d2": [
             {
               "id": 7485,
               "nome": "Mangas",
               "costo": 6
             }
           ],
-          "d2": [
+          "d3": [
             {
               "id": 6956,
               "nome": "Solet",
               "costo": 13
             }
           ],
-          "d3": [
+          "d4": [
             {
               "id": 6660,
               "nome": "Marcandalli",
               "costo": 6
             }
           ],
-          "d4": [
+          "d5": [
             {
               "id": 5641,
               "nome": "Chalobah T.",
               "costo": 9
             }
           ],
-          "d5": [
+          "d6": [
             {
               "id": 5620,
               "nome": "Tavares N.",
               "costo": 9,
               "statoM": 1
-            }
-          ],
-          "d6": [
-            {
-              "id": 4998,
-              "nome": "Molina N.",
-              "costo": 18
             }
           ],
           "d7": [
@@ -565,55 +677,48 @@
           ],
           "c1": [
             {
-              "id": 7625,
-              "nome": "Goncalves P.",
-              "costo": 11,
-              "statoM": 1
-            }
-          ],
-          "c2": [
-            {
-              "id": 7535,
-              "nome": "Fitz-Jim",
-              "costo": 4
-            }
-          ],
-          "c3": [
-            {
               "id": 7436,
               "nome": "Alajbegovic",
               "costo": 12
             }
           ],
-          "c4": [
+          "c2": [
             {
               "id": 7126,
               "nome": "Baturina",
               "costo": 19
             }
           ],
-          "c5": [
+          "c3": [
             {
               "id": 6895,
               "nome": "Dominguez B.",
               "costo": 3
             }
           ],
-          "c6": [
+          "c4": [
+            {
+              "id": 6294,
+              "nome": "Ndour",
+              "costo": 5,
+              "statoM": 2
+            }
+          ],
+          "c5": [
             {
               "id": 5507,
               "nome": "Busio",
               "costo": 5
             }
           ],
-          "c7": [
+          "c6": [
             {
               "id": 2848,
               "nome": "Frattesi",
               "costo": 7
             }
           ],
-          "c8": [
+          "c7": [
             {
               "id": 2423,
               "nome": "Pulisic",
@@ -621,25 +726,35 @@
               "statoM": 1
             }
           ],
+          "c8": [
+            {
+              "id": 1871,
+              "nome": "Deiola",
+              "costo": 4,
+              "statoM": 2
+            }
+          ],
           "a1": [
             {
-              "id": 7523,
-              "nome": "Varela G.",
-              "costo": 3
+              "id": 7612,
+              "nome": "Bobcek",
+              "costo": 12,
+              "statoM": 2
             }
           ],
           "a2": [
             {
-              "id": 7342,
-              "nome": "Elphege",
-              "costo": 3
+              "id": 7600,
+              "nome": "Osmajic",
+              "costo": 20,
+              "statoM": 2
             }
           ],
           "a3": [
             {
-              "id": 6397,
-              "nome": "Ramos G.",
-              "costo": 27
+              "id": 7523,
+              "nome": "Varela G.",
+              "costo": 3
             }
           ],
           "a4": [
@@ -717,6 +832,55 @@
           "ruolo": "a",
           "costo": 29,
           "svincolatoM": 1
+        },
+        {
+          "id": 6403,
+          "nome": "Christensen O.",
+          "ruolo": "p",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2521,
+          "nome": "De Gea",
+          "ruolo": "p",
+          "costo": 13,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4998,
+          "nome": "Molina N.",
+          "ruolo": "d",
+          "costo": 18,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7625,
+          "nome": "Goncalves P.",
+          "ruolo": "c",
+          "costo": 11,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7535,
+          "nome": "Fitz-Jim",
+          "ruolo": "c",
+          "costo": 4,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7342,
+          "nome": "Elphege",
+          "ruolo": "a",
+          "costo": 3,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6397,
+          "nome": "Ramos G.",
+          "ruolo": "a",
+          "costo": 27,
+          "svincolatoM": 2
         }
       ]
     },
@@ -747,44 +911,46 @@
           ],
           "d1": [
             {
-              "id": 7212,
-              "nome": "Heggem",
-              "costo": 6
-            }
-          ],
-          "d2": [
-            {
               "id": 6660,
               "nome": "Marcandalli",
               "costo": 6
             }
           ],
-          "d3": [
+          "d2": [
             {
               "id": 6495,
               "nome": "Comuzzo",
               "costo": 6
             }
           ],
-          "d4": [
+          "d3": [
             {
               "id": 5885,
               "nome": "Dodò",
               "costo": 10
             }
           ],
-          "d5": [
+          "d4": [
             {
               "id": 5641,
               "nome": "Chalobah T.",
               "costo": 9
             }
           ],
+          "d5": [
+            {
+              "id": 5603,
+              "nome": "Pongracic",
+              "costo": 5,
+              "statoM": 2
+            }
+          ],
           "d6": [
             {
-              "id": 4994,
-              "nome": "Vojvoda",
-              "costo": 8
+              "id": 5526,
+              "nome": "Scalvini",
+              "costo": 6,
+              "statoM": 2
             }
           ],
           "d7": [
@@ -810,34 +976,27 @@
           ],
           "c2": [
             {
-              "id": 5823,
-              "nome": "Baldanzi",
-              "costo": 11
+              "id": 6398,
+              "nome": "Isaksen",
+              "costo": 22,
+              "statoM": 2
             }
           ],
           "c3": [
-            {
-              "id": 5800,
-              "nome": "Gudmundsson A.",
-              "costo": 13,
-              "statoM": 1
-            }
-          ],
-          "c4": [
             {
               "id": 5589,
               "nome": "Konè M.",
               "costo": 10
             }
           ],
-          "c5": [
+          "c4": [
             {
               "id": 5559,
               "nome": "Da Cunha",
               "costo": 18
             }
           ],
-          "c6": [
+          "c5": [
             {
               "id": 2848,
               "nome": "Frattesi",
@@ -845,11 +1004,19 @@
               "statoM": 1
             }
           ],
-          "c7": [
+          "c6": [
             {
               "id": 2194,
               "nome": "Calhanoglu",
               "costo": 27
+            }
+          ],
+          "c7": [
+            {
+              "id": 1850,
+              "nome": "Kessiè",
+              "costo": 13,
+              "statoM": 2
             }
           ],
           "c8": [
@@ -861,44 +1028,46 @@
           ],
           "a1": [
             {
+              "id": 7600,
+              "nome": "Osmajic",
+              "costo": 20,
+              "statoM": 2
+            }
+          ],
+          "a2": [
+            {
+              "id": 7342,
+              "nome": "Elphege",
+              "costo": 6,
+              "statoM": 2
+            }
+          ],
+          "a3": [
+            {
               "id": 6434,
               "nome": "Yildiz",
               "costo": 23
             }
           ],
-          "a2": [
+          "a4": [
             {
               "id": 6397,
               "nome": "Ramos G.",
               "costo": 27
             }
           ],
-          "a3": [
+          "a5": [
             {
               "id": 5882,
               "nome": "Mota",
               "costo": 5
             }
           ],
-          "a4": [
+          "a6": [
             {
               "id": 5585,
               "nome": "Malen",
               "costo": 34
-            }
-          ],
-          "a5": [
-            {
-              "id": 4923,
-              "nome": "Colombo",
-              "costo": 11
-            }
-          ],
-          "a6": [
-            {
-              "id": 2764,
-              "nome": "Martinez L.",
-              "costo": 35
             }
           ]
         }
@@ -917,6 +1086,48 @@
           "ruolo": "c",
           "costo": 12,
           "svincolatoM": 1
+        },
+        {
+          "id": 7212,
+          "nome": "Heggem",
+          "ruolo": "d",
+          "costo": 6,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4994,
+          "nome": "Vojvoda",
+          "ruolo": "d",
+          "costo": 8,
+          "svincolatoM": 2
+        },
+        {
+          "id": 5823,
+          "nome": "Baldanzi",
+          "ruolo": "c",
+          "costo": 11,
+          "svincolatoM": 2
+        },
+        {
+          "id": 5800,
+          "nome": "Gudmundsson A.",
+          "ruolo": "c",
+          "costo": 13,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4923,
+          "nome": "Colombo",
+          "ruolo": "a",
+          "costo": 11,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2764,
+          "nome": "Martinez L.",
+          "ruolo": "a",
+          "costo": 35,
+          "svincolatoM": 2
         }
       ]
     },
@@ -1025,16 +1236,17 @@
           ],
           "c4": [
             {
-              "id": 5687,
-              "nome": "Vlasic",
-              "costo": 14
+              "id": 4777,
+              "nome": "McTominay",
+              "costo": 28
             }
           ],
           "c5": [
             {
-              "id": 4777,
-              "nome": "McTominay",
-              "costo": 28
+              "id": 2857,
+              "nome": "Traorè Hj.",
+              "costo": 8,
+              "statoM": 2
             }
           ],
           "c6": [
@@ -1061,12 +1273,21 @@
           ],
           "a1": [
             {
-              "id": 7561,
-              "nome": "Lontani",
-              "costo": 1
+              "id": 7017,
+              "nome": "Douvikas",
+              "costo": 29,
+              "statoM": 2
             }
           ],
           "a2": [
+            {
+              "id": 6215,
+              "nome": "Lucca",
+              "costo": 3,
+              "statoM": 2
+            }
+          ],
+          "a3": [
             {
               "id": 5995,
               "nome": "De Ketelaere",
@@ -1074,18 +1295,11 @@
               "statoM": 1
             }
           ],
-          "a3": [
+          "a4": [
             {
               "id": 5585,
               "nome": "Malen",
               "costo": 34
-            }
-          ],
-          "a4": [
-            {
-              "id": 4896,
-              "nome": "Maldini",
-              "costo": 5
             }
           ],
           "a5": [
@@ -1125,6 +1339,27 @@
           "ruolo": "a",
           "costo": 27,
           "svincolatoM": 1
+        },
+        {
+          "id": 5687,
+          "nome": "Vlasic",
+          "ruolo": "c",
+          "costo": 14,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7561,
+          "nome": "Lontani",
+          "ruolo": "a",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4896,
+          "nome": "Maldini",
+          "ruolo": "a",
+          "costo": 5,
+          "svincolatoM": 2
         }
       ]
     },
@@ -1171,37 +1406,38 @@
           ],
           "d3": [
             {
-              "id": 6766,
-              "nome": "Kelly L.",
-              "costo": 5
-            }
-          ],
-          "d4": [
-            {
               "id": 6495,
               "nome": "Comuzzo",
               "costo": 6
             }
           ],
-          "d5": [
+          "d4": [
             {
               "id": 5365,
               "nome": "Dragusin",
               "costo": 8
             }
           ],
-          "d6": [
+          "d5": [
             {
               "id": 4657,
               "nome": "Celik",
               "costo": 8
             }
           ],
-          "d7": [
+          "d6": [
             {
               "id": 4409,
               "nome": "Rrahmani",
               "costo": 14
+            }
+          ],
+          "d7": [
+            {
+              "id": 554,
+              "nome": "Zappacosta",
+              "costo": 4,
+              "statoM": 2
             }
           ],
           "d8": [
@@ -1227,34 +1463,42 @@
           ],
           "c3": [
             {
-              "id": 7036,
-              "nome": "Bakola",
-              "costo": 8,
-              "statoM": 1
-            }
-          ],
-          "c4": [
-            {
               "id": 6884,
               "nome": "Conceicao",
               "costo": 12
             }
           ],
-          "c5": [
+          "c4": [
             {
               "id": 6677,
               "nome": "Adzic",
               "costo": 5
             }
           ],
+          "c5": [
+            {
+              "id": 6294,
+              "nome": "Ndour",
+              "costo": 5,
+              "statoM": 2
+            }
+          ],
           "c6": [
+            {
+              "id": 5792,
+              "nome": "Ederson D.S.",
+              "costo": 9,
+              "statoM": 2
+            }
+          ],
+          "c7": [
             {
               "id": 5761,
               "nome": "Zhegrova",
               "costo": 6
             }
           ],
-          "c7": [
+          "c8": [
             {
               "id": 4911,
               "nome": "Douglas Luiz",
@@ -1262,48 +1506,41 @@
               "statoM": 1
             }
           ],
-          "c8": [
+          "a1": [
             {
-              "id": 4856,
-              "nome": "Chukwueze",
-              "costo": 10,
-              "statoM": 1
+              "id": 7523,
+              "nome": "Varela G.",
+              "costo": 25,
+              "statoM": 2
             }
           ],
-          "a1": [
+          "a2": [
             {
               "id": 7484,
               "nome": "Adams A.",
               "costo": 12
             }
           ],
-          "a2": [
+          "a3": [
             {
-              "id": 7120,
-              "nome": "Lang",
-              "costo": 4,
-              "statoM": 1
+              "id": 6822,
+              "nome": "Ekhator",
+              "costo": 2,
+              "statoM": 2
             }
           ],
-          "a3": [
+          "a4": [
             {
               "id": 5951,
               "nome": "Kolo Muani",
               "costo": 26
             }
           ],
-          "a4": [
+          "a5": [
             {
               "id": 5585,
               "nome": "Malen",
               "costo": 34
-            }
-          ],
-          "a5": [
-            {
-              "id": 2832,
-              "nome": "Boga",
-              "costo": 6
             }
           ],
           "a6": [
@@ -1365,6 +1602,41 @@
           "ruolo": "a",
           "costo": 5,
           "svincolatoM": 1
+        },
+        {
+          "id": 6766,
+          "nome": "Kelly L.",
+          "ruolo": "d",
+          "costo": 5,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7036,
+          "nome": "Bakola",
+          "ruolo": "c",
+          "costo": 8,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4856,
+          "nome": "Chukwueze",
+          "ruolo": "c",
+          "costo": 10,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7120,
+          "nome": "Lang",
+          "ruolo": "a",
+          "costo": 4,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2832,
+          "nome": "Boga",
+          "ruolo": "a",
+          "costo": 6,
+          "svincolatoM": 2
         }
       ]
     },
@@ -1397,33 +1669,26 @@
           ],
           "d1": [
             {
-              "id": 7181,
-              "nome": "Wesley",
-              "costo": 17
-            }
-          ],
-          "d2": [
-            {
               "id": 6821,
               "nome": "Hainaut",
               "costo": 3
             }
           ],
-          "d3": [
+          "d2": [
             {
               "id": 6660,
               "nome": "Marcandalli",
               "costo": 6
             }
           ],
-          "d4": [
+          "d3": [
             {
               "id": 6039,
               "nome": "Cabal",
               "costo": 1
             }
           ],
-          "d5": [
+          "d4": [
             {
               "id": 5620,
               "nome": "Tavares N.",
@@ -1431,18 +1696,26 @@
               "statoM": 1
             }
           ],
-          "d6": [
+          "d5": [
             {
               "id": 4734,
               "nome": "Miranda J.",
               "costo": 8
             }
           ],
-          "d7": [
+          "d6": [
             {
               "id": 4409,
               "nome": "Rrahmani",
               "costo": 14
+            }
+          ],
+          "d7": [
+            {
+              "id": 2788,
+              "nome": "Bremer",
+              "costo": 19,
+              "statoM": 2
             }
           ],
           "d8": [
@@ -1454,17 +1727,18 @@
           ],
           "c1": [
             {
-              "id": 6844,
-              "nome": "Rowe",
-              "costo": 9,
-              "statoM": 1
+              "id": 6875,
+              "nome": "Paz N.",
+              "costo": 29,
+              "statoM": 2
             }
           ],
           "c2": [
             {
-              "id": 6677,
-              "nome": "Adzic",
-              "costo": 5
+              "id": 6844,
+              "nome": "Rowe",
+              "costo": 9,
+              "statoM": 1
             }
           ],
           "c3": [
@@ -1483,23 +1757,26 @@
           ],
           "c5": [
             {
-              "id": 6191,
-              "nome": "Belahyane",
-              "costo": 1
+              "id": 4777,
+              "nome": "McTominay",
+              "costo": 19,
+              "statoM": 2
             }
           ],
           "c6": [
             {
-              "id": 6010,
-              "nome": "Fazzini",
-              "costo": 7
+              "id": 4479,
+              "nome": "Elmas",
+              "costo": 13,
+              "statoM": 2
             }
           ],
           "c7": [
             {
-              "id": 2194,
-              "nome": "Calhanoglu",
-              "costo": 27
+              "id": 4349,
+              "nome": "Nicolussi Caviglia",
+              "costo": 2,
+              "statoM": 2
             }
           ],
           "c8": [
@@ -1527,9 +1804,10 @@
           ],
           "a3": [
             {
-              "id": 6204,
-              "nome": "Kvernadze",
-              "costo": 4
+              "id": 6435,
+              "nome": "Krstovic",
+              "costo": 29,
+              "statoM": 2
             }
           ],
           "a4": [
@@ -1549,9 +1827,10 @@
           ],
           "a6": [
             {
-              "id": 309,
-              "nome": "Dybala",
-              "costo": 14
+              "id": 2103,
+              "nome": "Pellegri",
+              "costo": 3,
+              "statoM": 2
             }
           ]
         }
@@ -1605,6 +1884,55 @@
           "ruolo": "a",
           "costo": 29,
           "svincolatoM": 1
+        },
+        {
+          "id": 7181,
+          "nome": "Wesley",
+          "ruolo": "d",
+          "costo": 17,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6677,
+          "nome": "Adzic",
+          "ruolo": "c",
+          "costo": 5,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6191,
+          "nome": "Belahyane",
+          "ruolo": "c",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6010,
+          "nome": "Fazzini",
+          "ruolo": "c",
+          "costo": 7,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2194,
+          "nome": "Calhanoglu",
+          "ruolo": "c",
+          "costo": 27,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6204,
+          "nome": "Kvernadze",
+          "ruolo": "a",
+          "costo": 4,
+          "svincolatoM": 2
+        },
+        {
+          "id": 309,
+          "nome": "Dybala",
+          "ruolo": "a",
+          "costo": 14,
+          "svincolatoM": 2
         }
       ]
     },
@@ -1635,26 +1963,19 @@
           ],
           "d1": [
             {
-              "id": 7181,
-              "nome": "Wesley",
-              "costo": 17
-            }
-          ],
-          "d2": [
-            {
               "id": 6869,
               "nome": "Ramon",
               "costo": 10
             }
           ],
-          "d3": [
+          "d2": [
             {
               "id": 6821,
               "nome": "Hainaut",
               "costo": 3
             }
           ],
-          "d4": [
+          "d3": [
             {
               "id": 6809,
               "nome": "Marianucci",
@@ -1662,27 +1983,35 @@
               "statoM": 1
             }
           ],
-          "d5": [
-            {
-              "id": 6638,
-              "nome": "Marin R.",
-              "costo": 2,
-              "statoM": 1
-            }
-          ],
-          "d6": [
+          "d4": [
             {
               "id": 6217,
               "nome": "Bisseck",
               "costo": 11
             }
           ],
+          "d5": [
+            {
+              "id": 4409,
+              "nome": "Rrahmani",
+              "costo": 11,
+              "statoM": 2
+            }
+          ],
+          "d6": [
+            {
+              "id": 4177,
+              "nome": "Pavard",
+              "costo": 3,
+              "statoM": 2
+            }
+          ],
           "d7": [
             {
-              "id": 4433,
-              "nome": "Zortea",
-              "costo": 6,
-              "statoM": 1
+              "id": 554,
+              "nome": "Zappacosta",
+              "costo": 4,
+              "statoM": 2
             }
           ],
           "d8": [
@@ -1701,46 +2030,47 @@
           ],
           "c2": [
             {
+              "id": 6875,
+              "nome": "Paz N.",
+              "costo": 29,
+              "statoM": 2
+            }
+          ],
+          "c3": [
+            {
               "id": 6844,
               "nome": "Rowe",
               "costo": 9,
               "statoM": 1
             }
           ],
-          "c3": [
+          "c4": [
             {
               "id": 6503,
               "nome": "Stankovic A.",
               "costo": 3
             }
           ],
-          "c4": [
+          "c5": [
+            {
+              "id": 6398,
+              "nome": "Isaksen",
+              "costo": 22,
+              "statoM": 2
+            }
+          ],
+          "c6": [
             {
               "id": 6294,
               "nome": "Ndour",
               "costo": 8
             }
           ],
-          "c5": [
+          "c7": [
             {
               "id": 5687,
               "nome": "Vlasic",
               "costo": 14
-            }
-          ],
-          "c6": [
-            {
-              "id": 2848,
-              "nome": "Frattesi",
-              "costo": 12,
-              "statoM": 1
-            }
-          ],
-          "c7": [
-            {
-              "id": 2517,
-              "nome": "De Bruyne",
-              "costo": 15
             }
           ],
           "c8": [
@@ -1752,32 +2082,33 @@
           ],
           "a1": [
             {
-              "id": 7627,
-              "nome": "Enem",
-              "costo": 1,
-              "statoM": 1
-            }
-          ],
-          "a2": [
-            {
-              "id": 7561,
-              "nome": "Lontani",
-              "costo": 1
-            }
-          ],
-          "a3": [
-            {
               "id": 7017,
               "nome": "Douvikas",
               "costo": 22,
               "statoM": 1
             }
           ],
-          "a4": [
+          "a2": [
+            {
+              "id": 6397,
+              "nome": "Ramos G.",
+              "costo": 18,
+              "statoM": 2
+            }
+          ],
+          "a3": [
             {
               "id": 5585,
               "nome": "Malen",
               "costo": 34
+            }
+          ],
+          "a4": [
+            {
+              "id": 4387,
+              "nome": "Adorante",
+              "costo": 6,
+              "statoM": 2
             }
           ],
           "a5": [
@@ -1845,6 +2176,55 @@
           "ruolo": "a",
           "costo": 26,
           "svincolatoM": 1
+        },
+        {
+          "id": 7181,
+          "nome": "Wesley",
+          "ruolo": "d",
+          "costo": 17,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6638,
+          "nome": "Marin R.",
+          "ruolo": "d",
+          "costo": 2,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4433,
+          "nome": "Zortea",
+          "ruolo": "d",
+          "costo": 6,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2848,
+          "nome": "Frattesi",
+          "ruolo": "c",
+          "costo": 12,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2517,
+          "nome": "De Bruyne",
+          "ruolo": "c",
+          "costo": 15,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7627,
+          "nome": "Enem",
+          "ruolo": "a",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7561,
+          "nome": "Lontani",
+          "ruolo": "a",
+          "costo": 1,
+          "svincolatoM": 2
         }
       ]
     },
@@ -1854,10 +2234,10 @@
         {
           "p1": [
             {
-              "id": 6662,
-              "nome": "Corvi",
-              "costo": 4,
-              "statoM": 1
+              "id": 7626,
+              "nome": "Pompei",
+              "costo": 1,
+              "statoM": 2
             }
           ],
           "p2": [
@@ -1883,25 +2263,26 @@
           ],
           "d2": [
             {
-              "id": 7219,
-              "nome": "Bernasconi",
-              "costo": 6
-            }
-          ],
-          "d3": [
-            {
               "id": 7012,
               "nome": "Provstgaard",
               "costo": 5,
               "statoM": 1
             }
           ],
+          "d3": [
+            {
+              "id": 6485,
+              "nome": "Kristensen T.",
+              "costo": 3,
+              "statoM": 2
+            }
+          ],
           "d4": [
             {
-              "id": 6638,
-              "nome": "Marin R.",
-              "costo": 2,
-              "statoM": 1
+              "id": 5982,
+              "nome": "Spence",
+              "costo": 6,
+              "statoM": 2
             }
           ],
           "d5": [
@@ -1942,9 +2323,10 @@
           ],
           "c2": [
             {
-              "id": 6677,
-              "nome": "Adzic",
-              "costo": 5
+              "id": 7314,
+              "nome": "Taylor K.",
+              "costo": 18,
+              "statoM": 2
             }
           ],
           "c3": [
@@ -1964,31 +2346,32 @@
           ],
           "c5": [
             {
+              "id": 5850,
+              "nome": "Lovric",
+              "costo": 7,
+              "statoM": 2
+            }
+          ],
+          "c6": [
+            {
               "id": 5687,
               "nome": "Vlasic",
               "costo": 14
             }
           ],
-          "c6": [
+          "c7": [
             {
               "id": 5559,
               "nome": "Da Cunha",
               "costo": 18
             }
           ],
-          "c7": [
-            {
-              "id": 5119,
-              "nome": "Samardzic",
-              "costo": 14,
-              "statoM": 1
-            }
-          ],
           "c8": [
             {
-              "id": 2167,
-              "nome": "Orsolini",
-              "costo": 26
+              "id": 4777,
+              "nome": "McTominay",
+              "costo": 19,
+              "statoM": 2
             }
           ],
           "a1": [
@@ -2008,9 +2391,10 @@
           ],
           "a3": [
             {
-              "id": 6204,
-              "nome": "Kvernadze",
-              "costo": 4
+              "id": 6397,
+              "nome": "Ramos G.",
+              "costo": 18,
+              "statoM": 2
             }
           ],
           "a4": [
@@ -2085,6 +2469,55 @@
           "ruolo": "a",
           "costo": 1,
           "svincolatoM": 1
+        },
+        {
+          "id": 6662,
+          "nome": "Corvi",
+          "ruolo": "p",
+          "costo": 4,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7219,
+          "nome": "Bernasconi",
+          "ruolo": "d",
+          "costo": 6,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6638,
+          "nome": "Marin R.",
+          "ruolo": "d",
+          "costo": 2,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6677,
+          "nome": "Adzic",
+          "ruolo": "c",
+          "costo": 5,
+          "svincolatoM": 2
+        },
+        {
+          "id": 5119,
+          "nome": "Samardzic",
+          "ruolo": "c",
+          "costo": 14,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2167,
+          "nome": "Orsolini",
+          "ruolo": "c",
+          "costo": 26,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6204,
+          "nome": "Kvernadze",
+          "ruolo": "a",
+          "costo": 4,
+          "svincolatoM": 2
         }
       ]
     },
@@ -2130,10 +2563,10 @@
           ],
           "d3": [
             {
-              "id": 6638,
-              "nome": "Marin R.",
-              "costo": 2,
-              "statoM": 1
+              "id": 6632,
+              "nome": "Gaspar K.",
+              "costo": 3,
+              "statoM": 2
             }
           ],
           "d4": [
@@ -2145,23 +2578,24 @@
           ],
           "d5": [
             {
-              "id": 6039,
-              "nome": "Cabal",
-              "costo": 1
-            }
-          ],
-          "d6": [
-            {
               "id": 5641,
               "nome": "Chalobah T.",
               "costo": 9
             }
           ],
-          "d7": [
+          "d6": [
             {
               "id": 2120,
               "nome": "Bastoni",
               "costo": 14
+            }
+          ],
+          "d7": [
+            {
+              "id": 554,
+              "nome": "Zappacosta",
+              "costo": 4,
+              "statoM": 2
             }
           ],
           "d8": [
@@ -2181,34 +2615,44 @@
           ],
           "c2": [
             {
-              "id": 7535,
-              "nome": "Fitz-Jim",
-              "costo": 4
-            }
-          ],
-          "c3": [
-            {
               "id": 7126,
               "nome": "Baturina",
               "costo": 21,
               "statoM": 1
             }
           ],
+          "c3": [
+            {
+              "id": 6503,
+              "nome": "Stankovic A.",
+              "costo": 1,
+              "statoM": 2
+            }
+          ],
           "c4": [
+            {
+              "id": 6372,
+              "nome": "Moreira",
+              "costo": 22,
+              "statoM": 2
+            }
+          ],
+          "c5": [
             {
               "id": 6246,
               "nome": "Lipani",
               "costo": 2
             }
           ],
-          "c5": [
+          "c6": [
             {
-              "id": 4911,
-              "nome": "Douglas Luiz",
-              "costo": 4
+              "id": 4777,
+              "nome": "McTominay",
+              "costo": 19,
+              "statoM": 2
             }
           ],
-          "c6": [
+          "c7": [
             {
               "id": 4179,
               "nome": "Gonzalez N.",
@@ -2216,7 +2660,7 @@
               "statoM": 1
             }
           ],
-          "c7": [
+          "c8": [
             {
               "id": 2848,
               "nome": "Frattesi",
@@ -2224,21 +2668,7 @@
               "statoM": 1
             }
           ],
-          "c8": [
-            {
-              "id": 2194,
-              "nome": "Calhanoglu",
-              "costo": 27
-            }
-          ],
           "a1": [
-            {
-              "id": 7561,
-              "nome": "Lontani",
-              "costo": 1
-            }
-          ],
-          "a2": [
             {
               "id": 7071,
               "nome": "Esposito F.P.",
@@ -2246,18 +2676,27 @@
               "statoM": 1
             }
           ],
+          "a2": [
+            {
+              "id": 7017,
+              "nome": "Douvikas",
+              "costo": 29,
+              "statoM": 2
+            }
+          ],
           "a3": [
             {
-              "id": 6215,
-              "nome": "Lucca",
-              "costo": 3
+              "id": 6822,
+              "nome": "Ekhator",
+              "costo": 2,
+              "statoM": 2
             }
           ],
           "a4": [
             {
-              "id": 5951,
-              "nome": "Kolo Muani",
-              "costo": 26
+              "id": 6215,
+              "nome": "Lucca",
+              "costo": 3
             }
           ],
           "a5": [
@@ -2325,6 +2764,55 @@
           "ruolo": "a",
           "costo": 11,
           "svincolatoM": 1
+        },
+        {
+          "id": 6638,
+          "nome": "Marin R.",
+          "ruolo": "d",
+          "costo": 2,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6039,
+          "nome": "Cabal",
+          "ruolo": "d",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7535,
+          "nome": "Fitz-Jim",
+          "ruolo": "c",
+          "costo": 4,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4911,
+          "nome": "Douglas Luiz",
+          "ruolo": "c",
+          "costo": 4,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2194,
+          "nome": "Calhanoglu",
+          "ruolo": "c",
+          "costo": 27,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7561,
+          "nome": "Lontani",
+          "ruolo": "a",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 5951,
+          "nome": "Kolo Muani",
+          "ruolo": "a",
+          "costo": 26,
+          "svincolatoM": 2
         }
       ]
     },
@@ -2355,19 +2843,12 @@
           ],
           "d1": [
             {
-              "id": 7294,
-              "nome": "Valdepenas",
-              "costo": 6
-            }
-          ],
-          "d2": [
-            {
               "id": 7268,
               "nome": "Rodriguez Ju.",
               "costo": 3
             }
           ],
-          "d3": [
+          "d2": [
             {
               "id": 7181,
               "nome": "Wesley",
@@ -2375,18 +2856,28 @@
               "statoM": 1
             }
           ],
+          "d3": [
+            {
+              "id": 4994,
+              "nome": "Vojvoda",
+              "costo": 4,
+              "statoM": 2
+            }
+          ],
           "d4": [
             {
-              "id": 6039,
-              "nome": "Cabal",
-              "costo": 1
+              "id": 4657,
+              "nome": "Celik",
+              "costo": 6,
+              "statoM": 2
             }
           ],
           "d5": [
             {
-              "id": 5307,
-              "nome": "Valenti",
-              "costo": 4
+              "id": 4378,
+              "nome": "Ranieri L.",
+              "costo": 2,
+              "statoM": 2
             }
           ],
           "d6": [
@@ -2420,33 +2911,27 @@
           ],
           "c2": [
             {
-              "id": 6903,
-              "nome": "Hasa",
-              "costo": 2
-            }
-          ],
-          "c3": [
-            {
               "id": 6884,
               "nome": "Conceicao",
               "costo": 12
             }
           ],
-          "c4": [
+          "c3": [
             {
               "id": 6875,
               "nome": "Paz N.",
               "costo": 30
             }
           ],
-          "c5": [
+          "c4": [
             {
-              "id": 5007,
-              "nome": "Ilic",
-              "costo": 1
+              "id": 6503,
+              "nome": "Stankovic A.",
+              "costo": 1,
+              "statoM": 2
             }
           ],
-          "c6": [
+          "c5": [
             {
               "id": 4179,
               "nome": "Gonzalez N.",
@@ -2454,7 +2939,7 @@
               "statoM": 1
             }
           ],
-          "c7": [
+          "c6": [
             {
               "id": 2848,
               "nome": "Frattesi",
@@ -2462,11 +2947,19 @@
               "statoM": 1
             }
           ],
-          "c8": [
+          "c7": [
             {
               "id": 2194,
               "nome": "Calhanoglu",
               "costo": 27
+            }
+          ],
+          "c8": [
+            {
+              "id": 22,
+              "nome": "De Roon",
+              "costo": 6,
+              "statoM": 2
             }
           ],
           "a1": [
@@ -2565,6 +3058,41 @@
           "ruolo": "a",
           "costo": 13,
           "svincolatoM": 1
+        },
+        {
+          "id": 7294,
+          "nome": "Valdepenas",
+          "ruolo": "d",
+          "costo": 6,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6039,
+          "nome": "Cabal",
+          "ruolo": "d",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 5307,
+          "nome": "Valenti",
+          "ruolo": "d",
+          "costo": 4,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6903,
+          "nome": "Hasa",
+          "ruolo": "c",
+          "costo": 2,
+          "svincolatoM": 2
+        },
+        {
+          "id": 5007,
+          "nome": "Ilic",
+          "ruolo": "c",
+          "costo": 1,
+          "svincolatoM": 2
         }
       ]
     },
@@ -2574,9 +3102,10 @@
         {
           "p1": [
             {
-              "id": 2814,
-              "nome": "Provedel",
-              "costo": 2
+              "id": 2845,
+              "nome": "Contini",
+              "costo": 1,
+              "statoM": 2
             }
           ],
           "p2": [
@@ -2595,12 +3124,20 @@
           ],
           "d1": [
             {
+              "id": 7599,
+              "nome": "Lulli",
+              "costo": 12,
+              "statoM": 2
+            }
+          ],
+          "d2": [
+            {
               "id": 7181,
               "nome": "Wesley",
               "costo": 17
             }
           ],
-          "d2": [
+          "d3": [
             {
               "id": 7131,
               "nome": "Floriani Mussolini",
@@ -2608,47 +3145,40 @@
               "statoM": 1
             }
           ],
-          "d3": [
+          "d4": [
             {
               "id": 7012,
               "nome": "Provstgaard",
               "costo": 3
             }
           ],
-          "d4": [
-            {
-              "id": 6989,
-              "nome": "Tiago Gabriel",
-              "costo": 7
-            }
-          ],
           "d5": [
-            {
-              "id": 6638,
-              "nome": "Marin R.",
-              "costo": 2,
-              "statoM": 1
-            }
-          ],
-          "d6": [
             {
               "id": 5982,
               "nome": "Spence",
               "costo": 12
             }
           ],
-          "d7": [
+          "d6": [
             {
               "id": 2816,
               "nome": "Di Lorenzo",
               "costo": 12
             }
           ],
-          "d8": [
+          "d7": [
             {
               "id": 2120,
               "nome": "Bastoni",
               "costo": 14
+            }
+          ],
+          "d8": [
+            {
+              "id": 554,
+              "nome": "Zappacosta",
+              "costo": 4,
+              "statoM": 2
             }
           ],
           "c1": [
@@ -2681,25 +3211,26 @@
           ],
           "c5": [
             {
-              "id": 4199,
-              "nome": "Loftus-Cheek",
-              "costo": 4,
-              "statoM": 1
+              "id": 6398,
+              "nome": "Isaksen",
+              "costo": 22,
+              "statoM": 2
             }
           ],
           "c6": [
             {
-              "id": 2848,
-              "nome": "Frattesi",
-              "costo": 12,
-              "statoM": 1
+              "id": 6372,
+              "nome": "Moreira",
+              "costo": 22,
+              "statoM": 2
             }
           ],
           "c7": [
             {
-              "id": 2167,
-              "nome": "Orsolini",
-              "costo": 26
+              "id": 5295,
+              "nome": "Musah",
+              "costo": 8,
+              "statoM": 2
             }
           ],
           "c8": [
@@ -2734,17 +3265,18 @@
           ],
           "a4": [
             {
-              "id": 5585,
-              "nome": "Malen",
-              "costo": 37,
-              "statoM": 1
+              "id": 5951,
+              "nome": "Kolo Muani",
+              "costo": 15,
+              "statoM": 2
             }
           ],
           "a5": [
             {
-              "id": 4896,
-              "nome": "Maldini",
-              "costo": 5
+              "id": 5585,
+              "nome": "Malen",
+              "costo": 37,
+              "statoM": 1
             }
           ],
           "a6": [
@@ -2805,6 +3337,55 @@
           "ruolo": "a",
           "costo": 13,
           "svincolatoM": 1
+        },
+        {
+          "id": 2814,
+          "nome": "Provedel",
+          "ruolo": "p",
+          "costo": 2,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6989,
+          "nome": "Tiago Gabriel",
+          "ruolo": "d",
+          "costo": 7,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6638,
+          "nome": "Marin R.",
+          "ruolo": "d",
+          "costo": 2,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4199,
+          "nome": "Loftus-Cheek",
+          "ruolo": "c",
+          "costo": 4,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2848,
+          "nome": "Frattesi",
+          "ruolo": "c",
+          "costo": 12,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2167,
+          "nome": "Orsolini",
+          "ruolo": "c",
+          "costo": 26,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4896,
+          "nome": "Maldini",
+          "ruolo": "a",
+          "costo": 5,
+          "svincolatoM": 2
         }
       ]
     },
@@ -2835,17 +3416,17 @@
           ],
           "d1": [
             {
-              "id": 7573,
-              "nome": "Cinquegrano",
-              "costo": 5,
-              "statoM": 1
+              "id": 7181,
+              "nome": "Wesley",
+              "costo": 17
             }
           ],
           "d2": [
             {
-              "id": 7181,
-              "nome": "Wesley",
-              "costo": 17
+              "id": 7014,
+              "nome": "Smolcic I.",
+              "costo": 4,
+              "statoM": 2
             }
           ],
           "d3": [
@@ -2864,9 +3445,10 @@
           ],
           "d5": [
             {
-              "id": 6039,
-              "nome": "Cabal",
-              "costo": 1
+              "id": 5514,
+              "nome": "Vasquez",
+              "costo": 6,
+              "statoM": 2
             }
           ],
           "d6": [
@@ -2892,34 +3474,19 @@
           ],
           "c1": [
             {
-              "id": 7535,
-              "nome": "Fitz-Jim",
-              "costo": 6,
-              "statoM": 1
-            }
-          ],
-          "c2": [
-            {
               "id": 6884,
               "nome": "Conceicao",
               "costo": 12
             }
           ],
-          "c3": [
-            {
-              "id": 6677,
-              "nome": "Adzic",
-              "costo": 5
-            }
-          ],
-          "c4": [
+          "c2": [
             {
               "id": 6592,
               "nome": "Forson O.",
               "costo": 1
             }
           ],
-          "c5": [
+          "c3": [
             {
               "id": 6372,
               "nome": "Moreira",
@@ -2927,25 +3494,42 @@
               "statoM": 1
             }
           ],
-          "c6": [
+          "c4": [
             {
-              "id": 5119,
-              "nome": "Samardzic",
-              "costo": 12
+              "id": 4777,
+              "nome": "McTominay",
+              "costo": 19,
+              "statoM": 2
             }
           ],
-          "c7": [
+          "c5": [
             {
               "id": 2848,
               "nome": "Frattesi",
               "costo": 7
             }
           ],
-          "c8": [
+          "c6": [
+            {
+              "id": 2765,
+              "nome": "Odgaard",
+              "costo": 6,
+              "statoM": 2
+            }
+          ],
+          "c7": [
             {
               "id": 2194,
               "nome": "Calhanoglu",
               "costo": 27
+            }
+          ],
+          "c8": [
+            {
+              "id": 1871,
+              "nome": "Deiola",
+              "costo": 4,
+              "statoM": 2
             }
           ],
           "a1": [
@@ -2965,24 +3549,26 @@
           ],
           "a3": [
             {
-              "id": 6397,
-              "nome": "Ramos G.",
-              "costo": 27
+              "id": 6556,
+              "nome": "Noslin",
+              "costo": 22,
+              "statoM": 2
             }
           ],
           "a4": [
+            {
+              "id": 5995,
+              "nome": "De Ketelaere",
+              "costo": 17,
+              "statoM": 2
+            }
+          ],
+          "a5": [
             {
               "id": 5585,
               "nome": "Malen",
               "costo": 37,
               "statoM": 1
-            }
-          ],
-          "a5": [
-            {
-              "id": 4896,
-              "nome": "Maldini",
-              "costo": 5
             }
           ],
           "a6": [
@@ -3029,6 +3615,55 @@
           "ruolo": "a",
           "costo": 26,
           "svincolatoM": 1
+        },
+        {
+          "id": 7573,
+          "nome": "Cinquegrano",
+          "ruolo": "d",
+          "costo": 5,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6039,
+          "nome": "Cabal",
+          "ruolo": "d",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7535,
+          "nome": "Fitz-Jim",
+          "ruolo": "c",
+          "costo": 6,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6677,
+          "nome": "Adzic",
+          "ruolo": "c",
+          "costo": 5,
+          "svincolatoM": 2
+        },
+        {
+          "id": 5119,
+          "nome": "Samardzic",
+          "ruolo": "c",
+          "costo": 12,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6397,
+          "nome": "Ramos G.",
+          "ruolo": "a",
+          "costo": 27,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4896,
+          "nome": "Maldini",
+          "ruolo": "a",
+          "costo": 5,
+          "svincolatoM": 2
         }
       ]
     },
@@ -3067,44 +3702,46 @@
           ],
           "d2": [
             {
-              "id": 6217,
-              "nome": "Bisseck",
-              "costo": 11
+              "id": 7131,
+              "nome": "Floriani Mussolini",
+              "costo": 12,
+              "statoM": 2
             }
           ],
           "d3": [
+            {
+              "id": 6892,
+              "nome": "Schingtienne",
+              "costo": 1,
+              "statoM": 2
+            }
+          ],
+          "d4": [
             {
               "id": 6189,
               "nome": "Missori",
               "costo": 1
             }
           ],
-          "d4": [
+          "d5": [
             {
               "id": 6042,
               "nome": "Lucumì",
               "costo": 8
             }
           ],
-          "d5": [
+          "d6": [
             {
               "id": 4976,
               "nome": "Kalulu",
               "costo": 13
             }
           ],
-          "d6": [
+          "d7": [
             {
               "id": 4887,
               "nome": "Bellanova",
               "costo": 6
-            }
-          ],
-          "d7": [
-            {
-              "id": 4409,
-              "nome": "Rrahmani",
-              "costo": 14
             }
           ],
           "d8": [
@@ -3132,82 +3769,84 @@
           ],
           "c3": [
             {
-              "id": 7126,
-              "nome": "Baturina",
-              "costo": 21,
-              "statoM": 1
+              "id": 6618,
+              "nome": "Cissè A.",
+              "costo": 15,
+              "statoM": 2
             }
           ],
           "c4": [
-            {
-              "id": 7078,
-              "nome": "Mastantuono",
-              "costo": 12
-            }
-          ],
-          "c5": [
             {
               "id": 6410,
               "nome": "Kaba",
               "costo": 1
             }
           ],
-          "c6": [
+          "c5": [
             {
               "id": 6212,
               "nome": "Zarraga",
               "costo": 1
             }
           ],
-          "c7": [
-            {
-              "id": 6191,
-              "nome": "Belahyane",
-              "costo": 1
-            }
-          ],
-          "c8": [
+          "c6": [
             {
               "id": 4856,
               "nome": "Chukwueze",
               "costo": 6
             }
           ],
+          "c7": [
+            {
+              "id": 2848,
+              "nome": "Frattesi",
+              "costo": 20,
+              "statoM": 2
+            }
+          ],
+          "c8": [
+            {
+              "id": 632,
+              "nome": "Zaccagni",
+              "costo": 24,
+              "statoM": 2
+            }
+          ],
           "a1": [
+            {
+              "id": 7071,
+              "nome": "Esposito F.P.",
+              "costo": 28,
+              "statoM": 2
+            }
+          ],
+          "a2": [
+            {
+              "id": 7017,
+              "nome": "Douvikas",
+              "costo": 29,
+              "statoM": 2
+            }
+          ],
+          "a3": [
             {
               "id": 6981,
               "nome": "Vaz",
               "costo": 1
             }
           ],
-          "a2": [
+          "a4": [
             {
               "id": 5585,
               "nome": "Malen",
               "costo": 34
             }
           ],
-          "a3": [
-            {
-              "id": 5436,
-              "nome": "Raimondo",
-              "costo": 12,
-              "statoM": 1
-            }
-          ],
-          "a4": [
+          "a5": [
             {
               "id": 4923,
               "nome": "Colombo",
               "costo": 11
-            }
-          ],
-          "a5": [
-            {
-              "id": 4871,
-              "nome": "Thuram",
-              "costo": 31,
-              "statoM": 1
             }
           ],
           "a6": [
@@ -3269,6 +3908,55 @@
           "ruolo": "a",
           "costo": 19,
           "svincolatoM": 1
+        },
+        {
+          "id": 6217,
+          "nome": "Bisseck",
+          "ruolo": "d",
+          "costo": 11,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4409,
+          "nome": "Rrahmani",
+          "ruolo": "d",
+          "costo": 14,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7126,
+          "nome": "Baturina",
+          "ruolo": "c",
+          "costo": 21,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7078,
+          "nome": "Mastantuono",
+          "ruolo": "c",
+          "costo": 12,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6191,
+          "nome": "Belahyane",
+          "ruolo": "c",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 5436,
+          "nome": "Raimondo",
+          "ruolo": "a",
+          "costo": 12,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4871,
+          "nome": "Thuram",
+          "ruolo": "a",
+          "costo": 31,
+          "svincolatoM": 2
         }
       ]
     },
@@ -3299,45 +3987,47 @@
           ],
           "d1": [
             {
-              "id": 6892,
-              "nome": "Schingtienne",
-              "costo": 2,
-              "statoM": 1
-            }
-          ],
-          "d2": [
-            {
-              "id": 6531,
-              "nome": "Jimenez A.",
-              "costo": 8
-            }
-          ],
-          "d3": [
-            {
               "id": 6042,
               "nome": "Lucumì",
               "costo": 8
             }
           ],
-          "d4": [
+          "d2": [
             {
               "id": 5877,
               "nome": "Carlos Augusto",
               "costo": 7
             }
           ],
-          "d5": [
+          "d3": [
             {
               "id": 5833,
               "nome": "Gila",
               "costo": 12
             }
           ],
+          "d4": [
+            {
+              "id": 5526,
+              "nome": "Scalvini",
+              "costo": 6,
+              "statoM": 2
+            }
+          ],
+          "d5": [
+            {
+              "id": 5365,
+              "nome": "Dragusin",
+              "costo": 4,
+              "statoM": 2
+            }
+          ],
           "d6": [
             {
-              "id": 5520,
-              "nome": "Cambiaso",
-              "costo": 9
+              "id": 4807,
+              "nome": "Hermoso",
+              "costo": 17,
+              "statoM": 2
             }
           ],
           "d7": [
@@ -3363,34 +4053,27 @@
           ],
           "c2": [
             {
-              "id": 7078,
-              "nome": "Mastantuono",
-              "costo": 12
-            }
-          ],
-          "c3": [
-            {
               "id": 7070,
               "nome": "Sucic P.",
               "costo": 8
             }
           ],
-          "c4": [
+          "c3": [
             {
               "id": 6884,
               "nome": "Conceicao",
               "costo": 12
             }
           ],
-          "c5": [
+          "c4": [
             {
-              "id": 4911,
-              "nome": "Douglas Luiz",
-              "costo": 4,
-              "statoM": 1
+              "id": 6844,
+              "nome": "Rowe",
+              "costo": 6,
+              "statoM": 2
             }
           ],
-          "c6": [
+          "c5": [
             {
               "id": 2848,
               "nome": "Frattesi",
@@ -3398,11 +4081,19 @@
               "statoM": 1
             }
           ],
-          "c7": [
+          "c6": [
             {
               "id": 2194,
               "nome": "Calhanoglu",
               "costo": 27
+            }
+          ],
+          "c7": [
+            {
+              "id": 2167,
+              "nome": "Orsolini",
+              "costo": 20,
+              "statoM": 2
             }
           ],
           "c8": [
@@ -3414,21 +4105,13 @@
           ],
           "a1": [
             {
-              "id": 7120,
-              "nome": "Lang",
-              "costo": 4,
-              "statoM": 1
-            }
-          ],
-          "a2": [
-            {
               "id": 7071,
               "nome": "Esposito F.P.",
               "costo": 18,
               "statoM": 1
             }
           ],
-          "a3": [
+          "a2": [
             {
               "id": 7017,
               "nome": "Douvikas",
@@ -3436,18 +4119,27 @@
               "statoM": 1
             }
           ],
-          "a4": [
+          "a3": [
             {
-              "id": 6831,
-              "nome": "Neres",
-              "costo": 6
+              "id": 6822,
+              "nome": "Ekhator",
+              "costo": 2,
+              "statoM": 2
             }
           ],
-          "a5": [
+          "a4": [
             {
               "id": 6572,
               "nome": "Castro S.",
               "costo": 14
+            }
+          ],
+          "a5": [
+            {
+              "id": 5951,
+              "nome": "Kolo Muani",
+              "costo": 15,
+              "statoM": 2
             }
           ],
           "a6": [
@@ -3501,6 +4193,55 @@
           "ruolo": "a",
           "costo": 25,
           "svincolatoM": 1
+        },
+        {
+          "id": 6892,
+          "nome": "Schingtienne",
+          "ruolo": "d",
+          "costo": 2,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6531,
+          "nome": "Jimenez A.",
+          "ruolo": "d",
+          "costo": 8,
+          "svincolatoM": 2
+        },
+        {
+          "id": 5520,
+          "nome": "Cambiaso",
+          "ruolo": "d",
+          "costo": 9,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7078,
+          "nome": "Mastantuono",
+          "ruolo": "c",
+          "costo": 12,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4911,
+          "nome": "Douglas Luiz",
+          "ruolo": "c",
+          "costo": 4,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7120,
+          "nome": "Lang",
+          "ruolo": "a",
+          "costo": 4,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6831,
+          "nome": "Neres",
+          "ruolo": "a",
+          "costo": 6,
+          "svincolatoM": 2
         }
       ]
     },
@@ -3538,26 +4279,20 @@
           ],
           "d2": [
             {
-              "id": 7212,
-              "nome": "Heggem",
-              "costo": 6
-            }
-          ],
-          "d3": [
-            {
-              "id": 6925,
-              "nome": "Palma",
-              "costo": 2
-            }
-          ],
-          "d4": [
-            {
               "id": 6238,
               "nome": "Oyono A.",
               "costo": 5
             }
           ],
-          "d5": [
+          "d3": [
+            {
+              "id": 5750,
+              "nome": "Ostigard",
+              "costo": 7,
+              "statoM": 2
+            }
+          ],
+          "d4": [
             {
               "id": 5641,
               "nome": "Chalobah T.",
@@ -3565,11 +4300,19 @@
               "statoM": 1
             }
           ],
-          "d6": [
+          "d5": [
             {
               "id": 5526,
               "nome": "Scalvini",
               "costo": 10
+            }
+          ],
+          "d6": [
+            {
+              "id": 5022,
+              "nome": "Pavlovic",
+              "costo": 10,
+              "statoM": 2
             }
           ],
           "d7": [
@@ -3618,18 +4361,18 @@
           ],
           "c5": [
             {
-              "id": 6252,
-              "nome": "Folorunsho",
-              "costo": 3,
-              "statoM": 1
+              "id": 4777,
+              "nome": "McTominay",
+              "costo": 19,
+              "statoM": 2
             }
           ],
           "c6": [
             {
-              "id": 6191,
-              "nome": "Belahyane",
-              "costo": 5,
-              "statoM": 1
+              "id": 4349,
+              "nome": "Nicolussi Caviglia",
+              "costo": 2,
+              "statoM": 2
             }
           ],
           "c7": [
@@ -3642,19 +4385,13 @@
           ],
           "c8": [
             {
-              "id": 2517,
-              "nome": "De Bruyne",
-              "costo": 15
+              "id": 1850,
+              "nome": "Kessiè",
+              "costo": 13,
+              "statoM": 2
             }
           ],
           "a1": [
-            {
-              "id": 7561,
-              "nome": "Lontani",
-              "costo": 1
-            }
-          ],
-          "a2": [
             {
               "id": 7523,
               "nome": "Varela G.",
@@ -3662,11 +4399,20 @@
               "statoM": 1
             }
           ],
+          "a2": [
+            {
+              "id": 7342,
+              "nome": "Elphege",
+              "costo": 6,
+              "statoM": 2
+            }
+          ],
           "a3": [
             {
-              "id": 6397,
-              "nome": "Ramos G.",
-              "costo": 27
+              "id": 6052,
+              "nome": "Hojlund",
+              "costo": 20,
+              "statoM": 2
             }
           ],
           "a4": [
@@ -3741,6 +4487,55 @@
           "ruolo": "a",
           "costo": 19,
           "svincolatoM": 1
+        },
+        {
+          "id": 7212,
+          "nome": "Heggem",
+          "ruolo": "d",
+          "costo": 6,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6925,
+          "nome": "Palma",
+          "ruolo": "d",
+          "costo": 2,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6252,
+          "nome": "Folorunsho",
+          "ruolo": "c",
+          "costo": 3,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6191,
+          "nome": "Belahyane",
+          "ruolo": "c",
+          "costo": 5,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2517,
+          "nome": "De Bruyne",
+          "ruolo": "c",
+          "costo": 15,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7561,
+          "nome": "Lontani",
+          "ruolo": "a",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6397,
+          "nome": "Ramos G.",
+          "ruolo": "a",
+          "costo": 27,
+          "svincolatoM": 2
         }
       ]
     },
@@ -3771,26 +4566,12 @@
           ],
           "d1": [
             {
-              "id": 7238,
-              "nome": "Kouadio",
-              "costo": 3
-            }
-          ],
-          "d2": [
-            {
               "id": 6956,
               "nome": "Solet",
               "costo": 13
             }
           ],
-          "d3": [
-            {
-              "id": 6039,
-              "nome": "Cabal",
-              "costo": 1
-            }
-          ],
-          "d4": [
+          "d2": [
             {
               "id": 5982,
               "nome": "Spence",
@@ -3798,14 +4579,14 @@
               "statoM": 1
             }
           ],
-          "d5": [
+          "d3": [
             {
               "id": 5641,
               "nome": "Chalobah T.",
               "costo": 9
             }
           ],
-          "d6": [
+          "d4": [
             {
               "id": 5620,
               "nome": "Tavares N.",
@@ -3813,11 +4594,27 @@
               "statoM": 1
             }
           ],
-          "d7": [
+          "d5": [
             {
               "id": 4409,
               "nome": "Rrahmani",
               "costo": 14
+            }
+          ],
+          "d6": [
+            {
+              "id": 2788,
+              "nome": "Bremer",
+              "costo": 19,
+              "statoM": 2
+            }
+          ],
+          "d7": [
+            {
+              "id": 554,
+              "nome": "Zappacosta",
+              "costo": 4,
+              "statoM": 2
             }
           ],
           "d8": [
@@ -3829,17 +4626,18 @@
           ],
           "c1": [
             {
-              "id": 7535,
-              "nome": "Fitz-Jim",
-              "costo": 4
-            }
-          ],
-          "c2": [
-            {
               "id": 7472,
               "nome": "Calò",
               "costo": 11,
               "statoM": 1
+            }
+          ],
+          "c2": [
+            {
+              "id": 7138,
+              "nome": "Ordonez C.",
+              "costo": 3,
+              "statoM": 2
             }
           ],
           "c3": [
@@ -3851,17 +4649,17 @@
           ],
           "c4": [
             {
-              "id": 6618,
-              "nome": "Cissè A.",
-              "costo": 6,
-              "statoM": 1
+              "id": 6410,
+              "nome": "Kaba",
+              "costo": 1
             }
           ],
           "c5": [
             {
-              "id": 6410,
-              "nome": "Kaba",
-              "costo": 1
+              "id": 6294,
+              "nome": "Ndour",
+              "costo": 5,
+              "statoM": 2
             }
           ],
           "c6": [
@@ -3874,16 +4672,17 @@
           ],
           "c7": [
             {
-              "id": 2766,
-              "nome": "Zaniolo",
-              "costo": 18
+              "id": 4777,
+              "nome": "McTominay",
+              "costo": 19,
+              "statoM": 2
             }
           ],
           "c8": [
             {
-              "id": 2194,
-              "nome": "Calhanoglu",
-              "costo": 27
+              "id": 2766,
+              "nome": "Zaniolo",
+              "costo": 18
             }
           ],
           "a1": [
@@ -3903,31 +4702,32 @@
           ],
           "a3": [
             {
-              "id": 6397,
-              "nome": "Ramos G.",
-              "costo": 27
+              "id": 6435,
+              "nome": "Krstovic",
+              "costo": 29,
+              "statoM": 2
             }
           ],
           "a4": [
+            {
+              "id": 6052,
+              "nome": "Hojlund",
+              "costo": 20,
+              "statoM": 2
+            }
+          ],
+          "a5": [
             {
               "id": 5585,
               "nome": "Malen",
               "costo": 34
             }
           ],
-          "a5": [
+          "a6": [
             {
               "id": 2764,
               "nome": "Martinez L.",
               "costo": 35
-            }
-          ],
-          "a6": [
-            {
-              "id": 2061,
-              "nome": "Simeone",
-              "costo": 13,
-              "statoM": 1
             }
           ]
         }
@@ -3981,6 +4781,55 @@
           "ruolo": "a",
           "costo": 12,
           "svincolatoM": 1
+        },
+        {
+          "id": 7238,
+          "nome": "Kouadio",
+          "ruolo": "d",
+          "costo": 3,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6039,
+          "nome": "Cabal",
+          "ruolo": "d",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7535,
+          "nome": "Fitz-Jim",
+          "ruolo": "c",
+          "costo": 4,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6618,
+          "nome": "Cissè A.",
+          "ruolo": "c",
+          "costo": 6,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2194,
+          "nome": "Calhanoglu",
+          "ruolo": "c",
+          "costo": 27,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6397,
+          "nome": "Ramos G.",
+          "ruolo": "a",
+          "costo": 27,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2061,
+          "nome": "Simeone",
+          "ruolo": "a",
+          "costo": 13,
+          "svincolatoM": 2
         }
       ]
     },
@@ -4252,44 +5101,47 @@
           ],
           "d1": [
             {
+              "id": 7485,
+              "nome": "Mangas",
+              "costo": 15,
+              "statoM": 2
+            }
+          ],
+          "d2": [
+            {
               "id": 7238,
               "nome": "Kouadio",
               "costo": 3
             }
           ],
-          "d2": [
-            {
-              "id": 6925,
-              "nome": "Palma",
-              "costo": 2
-            }
-          ],
           "d3": [
             {
-              "id": 6638,
-              "nome": "Marin R.",
-              "costo": 2
+              "id": 6869,
+              "nome": "Ramon",
+              "costo": 20,
+              "statoM": 2
             }
           ],
           "d4": [
+            {
+              "id": 6238,
+              "nome": "Oyono A.",
+              "costo": 13,
+              "statoM": 2
+            }
+          ],
+          "d5": [
             {
               "id": 6039,
               "nome": "Cabal",
               "costo": 1
             }
           ],
-          "d5": [
+          "d6": [
             {
               "id": 5641,
               "nome": "Chalobah T.",
               "costo": 9
-            }
-          ],
-          "d6": [
-            {
-              "id": 4998,
-              "nome": "Molina N.",
-              "costo": 18
             }
           ],
           "d7": [
@@ -4316,24 +5168,25 @@
           ],
           "c2": [
             {
-              "id": 7078,
-              "nome": "Mastantuono",
-              "costo": 12
-            }
-          ],
-          "c3": [
-            {
               "id": 6190,
               "nome": "Pisilli",
               "costo": 5
             }
           ],
-          "c4": [
+          "c3": [
             {
               "id": 5850,
               "nome": "Lovric",
               "costo": 1,
               "statoM": 1
+            }
+          ],
+          "c4": [
+            {
+              "id": 5298,
+              "nome": "Pobega",
+              "costo": 18,
+              "statoM": 2
             }
           ],
           "c5": [
@@ -4345,25 +5198,26 @@
           ],
           "c6": [
             {
+              "id": 4479,
+              "nome": "Elmas",
+              "costo": 13,
+              "statoM": 2
+            }
+          ],
+          "c7": [
+            {
               "id": 4179,
               "nome": "Gonzalez N.",
               "costo": 13,
               "statoM": 1
             }
           ],
-          "c7": [
+          "c8": [
             {
               "id": 2848,
               "nome": "Frattesi",
               "costo": 12,
               "statoM": 1
-            }
-          ],
-          "c8": [
-            {
-              "id": 2194,
-              "nome": "Calhanoglu",
-              "costo": 27
             }
           ],
           "a1": [
@@ -4376,9 +5230,10 @@
           ],
           "a2": [
             {
-              "id": 7561,
-              "nome": "Lontani",
-              "costo": 1
+              "id": 7612,
+              "nome": "Bobcek",
+              "costo": 12,
+              "statoM": 2
             }
           ],
           "a3": [
@@ -4390,17 +5245,17 @@
           ],
           "a4": [
             {
-              "id": 5951,
-              "nome": "Kolo Muani",
-              "costo": 23,
-              "statoM": 1
+              "id": 5585,
+              "nome": "Malen",
+              "costo": 34
             }
           ],
           "a5": [
             {
-              "id": 5585,
-              "nome": "Malen",
-              "costo": 34
+              "id": 4387,
+              "nome": "Adorante",
+              "costo": 6,
+              "statoM": 2
             }
           ],
           "a6": [
@@ -4461,6 +5316,55 @@
           "ruolo": "a",
           "costo": 18,
           "svincolatoM": 1
+        },
+        {
+          "id": 6925,
+          "nome": "Palma",
+          "ruolo": "d",
+          "costo": 2,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6638,
+          "nome": "Marin R.",
+          "ruolo": "d",
+          "costo": 2,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4998,
+          "nome": "Molina N.",
+          "ruolo": "d",
+          "costo": 18,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7078,
+          "nome": "Mastantuono",
+          "ruolo": "c",
+          "costo": 12,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2194,
+          "nome": "Calhanoglu",
+          "ruolo": "c",
+          "costo": 27,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7561,
+          "nome": "Lontani",
+          "ruolo": "a",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 5951,
+          "nome": "Kolo Muani",
+          "ruolo": "a",
+          "costo": 23,
+          "svincolatoM": 2
         }
       ]
     },
@@ -4498,15 +5402,16 @@
           ],
           "d2": [
             {
-              "id": 6189,
-              "nome": "Missori",
-              "costo": 1
+              "id": 6660,
+              "nome": "Marcandalli",
+              "costo": 4,
+              "statoM": 2
             }
           ],
           "d3": [
             {
-              "id": 6039,
-              "nome": "Cabal",
+              "id": 6189,
+              "nome": "Missori",
               "costo": 1
             }
           ],
@@ -4527,9 +5432,10 @@
           ],
           "d6": [
             {
-              "id": 5307,
-              "nome": "Valenti",
-              "costo": 4
+              "id": 5365,
+              "nome": "Dragusin",
+              "costo": 4,
+              "statoM": 2
             }
           ],
           "d7": [
@@ -4563,47 +5469,48 @@
           ],
           "c3": [
             {
+              "id": 6884,
+              "nome": "Conceicao",
+              "costo": 13,
+              "statoM": 2
+            }
+          ],
+          "c4": [
+            {
               "id": 6875,
               "nome": "Paz N.",
               "costo": 29,
               "statoM": 1
             }
           ],
-          "c4": [
+          "c5": [
+            {
+              "id": 6398,
+              "nome": "Isaksen",
+              "costo": 22,
+              "statoM": 2
+            }
+          ],
+          "c6": [
+            {
+              "id": 6294,
+              "nome": "Ndour",
+              "costo": 5,
+              "statoM": 2
+            }
+          ],
+          "c7": [
             {
               "id": 6212,
               "nome": "Zarraga",
               "costo": 1
             }
           ],
-          "c5": [
-            {
-              "id": 4179,
-              "nome": "Gonzalez N.",
-              "costo": 13,
-              "statoM": 1
-            }
-          ],
-          "c6": [
+          "c8": [
             {
               "id": 2423,
               "nome": "Pulisic",
               "costo": 25,
-              "statoM": 1
-            }
-          ],
-          "c7": [
-            {
-              "id": 2167,
-              "nome": "Orsolini",
-              "costo": 26
-            }
-          ],
-          "c8": [
-            {
-              "id": 152,
-              "nome": "Zielinski",
-              "costo": 13,
               "statoM": 1
             }
           ],
@@ -4616,23 +5523,25 @@
           ],
           "a2": [
             {
-              "id": 6215,
-              "nome": "Lucca",
-              "costo": 3
+              "id": 6434,
+              "nome": "Yildiz",
+              "costo": 11,
+              "statoM": 2
             }
           ],
           "a3": [
             {
-              "id": 5585,
-              "nome": "Malen",
-              "costo": 34
+              "id": 6164,
+              "nome": "Vitinha O.",
+              "costo": 5,
+              "statoM": 2
             }
           ],
           "a4": [
             {
-              "id": 4923,
-              "nome": "Colombo",
-              "costo": 11
+              "id": 5585,
+              "nome": "Malen",
+              "costo": 34
             }
           ],
           "a5": [
@@ -4701,6 +5610,55 @@
           "ruolo": "a",
           "costo": 25,
           "svincolatoM": 1
+        },
+        {
+          "id": 6039,
+          "nome": "Cabal",
+          "ruolo": "d",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 5307,
+          "nome": "Valenti",
+          "ruolo": "d",
+          "costo": 4,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4179,
+          "nome": "Gonzalez N.",
+          "ruolo": "c",
+          "costo": 13,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2167,
+          "nome": "Orsolini",
+          "ruolo": "c",
+          "costo": 26,
+          "svincolatoM": 2
+        },
+        {
+          "id": 152,
+          "nome": "Zielinski",
+          "ruolo": "c",
+          "costo": 13,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6215,
+          "nome": "Lucca",
+          "ruolo": "a",
+          "costo": 3,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4923,
+          "nome": "Colombo",
+          "ruolo": "a",
+          "costo": 11,
+          "svincolatoM": 2
         }
       ]
     },
@@ -4731,51 +5689,53 @@
           ],
           "d1": [
             {
+              "id": 7537,
+              "nome": "Mitaj",
+              "costo": 3,
+              "statoM": 2
+            }
+          ],
+          "d2": [
+            {
+              "id": 7485,
+              "nome": "Mangas",
+              "costo": 15,
+              "statoM": 2
+            }
+          ],
+          "d3": [
+            {
               "id": 7219,
               "nome": "Bernasconi",
               "costo": 6
             }
           ],
-          "d2": [
+          "d4": [
             {
               "id": 7182,
               "nome": "Ndaba",
               "costo": 1
             }
           ],
-          "d3": [
+          "d5": [
             {
               "id": 6956,
               "nome": "Solet",
               "costo": 13
             }
           ],
-          "d4": [
+          "d6": [
             {
               "id": 6531,
               "nome": "Jimenez A.",
               "costo": 8
             }
           ],
-          "d5": [
-            {
-              "id": 6039,
-              "nome": "Cabal",
-              "costo": 1
-            }
-          ],
-          "d6": [
+          "d7": [
             {
               "id": 5750,
               "nome": "Ostigard",
               "costo": 11
-            }
-          ],
-          "d7": [
-            {
-              "id": 4998,
-              "nome": "Molina N.",
-              "costo": 18
             }
           ],
           "d8": [
@@ -4804,76 +5764,77 @@
           ],
           "c3": [
             {
+              "id": 6844,
+              "nome": "Rowe",
+              "costo": 6,
+              "statoM": 2
+            }
+          ],
+          "c4": [
+            {
               "id": 6410,
               "nome": "Kaba",
               "costo": 1
             }
           ],
-          "c4": [
+          "c5": [
             {
               "id": 6372,
               "nome": "Moreira",
               "costo": 12
             }
           ],
-          "c5": [
+          "c6": [
             {
               "id": 6212,
               "nome": "Zarraga",
               "costo": 1
             }
           ],
-          "c6": [
-            {
-              "id": 2194,
-              "nome": "Calhanoglu",
-              "costo": 27
-            }
-          ],
           "c7": [
             {
-              "id": 536,
-              "nome": "Politano",
-              "costo": 11,
-              "statoM": 1
+              "id": 4777,
+              "nome": "McTominay",
+              "costo": 19,
+              "statoM": 2
             }
           ],
           "c8": [
             {
-              "id": 184,
-              "nome": "Bernardeschi",
-              "costo": 12,
-              "statoM": 1
+              "id": 632,
+              "nome": "Zaccagni",
+              "costo": 24,
+              "statoM": 2
             }
           ],
           "a1": [
-            {
-              "id": 7627,
-              "nome": "Enem",
-              "costo": 1,
-              "statoM": 1
-            }
-          ],
-          "a2": [
             {
               "id": 7161,
               "nome": "Bayo V.",
               "costo": 1
             }
           ],
+          "a2": [
+            {
+              "id": 6822,
+              "nome": "Ekhator",
+              "costo": 2,
+              "statoM": 2
+            }
+          ],
           "a3": [
             {
-              "id": 6397,
-              "nome": "Ramos G.",
-              "costo": 27
+              "id": 6435,
+              "nome": "Krstovic",
+              "costo": 29,
+              "statoM": 2
             }
           ],
           "a4": [
             {
-              "id": 5951,
-              "nome": "Kolo Muani",
-              "costo": 23,
-              "statoM": 1
+              "id": 6397,
+              "nome": "Ramos G.",
+              "costo": 27
             }
           ],
           "a5": [
@@ -4941,6 +5902,55 @@
           "ruolo": "a",
           "costo": 23,
           "svincolatoM": 1
+        },
+        {
+          "id": 6039,
+          "nome": "Cabal",
+          "ruolo": "d",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 4998,
+          "nome": "Molina N.",
+          "ruolo": "d",
+          "costo": 18,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2194,
+          "nome": "Calhanoglu",
+          "ruolo": "c",
+          "costo": 27,
+          "svincolatoM": 2
+        },
+        {
+          "id": 536,
+          "nome": "Politano",
+          "ruolo": "c",
+          "costo": 11,
+          "svincolatoM": 2
+        },
+        {
+          "id": 184,
+          "nome": "Bernardeschi",
+          "ruolo": "c",
+          "costo": 12,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7627,
+          "nome": "Enem",
+          "ruolo": "a",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 5951,
+          "nome": "Kolo Muani",
+          "ruolo": "a",
+          "costo": 23,
+          "svincolatoM": 2
         }
       ]
     },
@@ -4971,32 +5981,33 @@
           ],
           "d1": [
             {
+              "id": 7599,
+              "nome": "Lulli",
+              "costo": 12,
+              "statoM": 2
+            }
+          ],
+          "d2": [
+            {
               "id": 7485,
               "nome": "Mangas",
               "costo": 10,
               "statoM": 1
             }
           ],
-          "d2": [
+          "d3": [
             {
               "id": 7238,
               "nome": "Kouadio",
               "costo": 3
             }
           ],
-          "d3": [
+          "d4": [
             {
               "id": 7131,
               "nome": "Floriani Mussolini",
               "costo": 3,
               "statoM": 1
-            }
-          ],
-          "d4": [
-            {
-              "id": 6681,
-              "nome": "Sagrado",
-              "costo": 2
             }
           ],
           "d5": [
@@ -5009,15 +6020,16 @@
           ],
           "d6": [
             {
-              "id": 2788,
-              "nome": "Bremer",
-              "costo": 15
+              "id": 4378,
+              "nome": "Ranieri L.",
+              "costo": 2,
+              "statoM": 2
             }
           ],
           "d7": [
             {
-              "id": 2296,
-              "nome": "Mancini",
+              "id": 2788,
+              "nome": "Bremer",
               "costo": 15
             }
           ],
@@ -5044,9 +6056,10 @@
           ],
           "c3": [
             {
-              "id": 6677,
-              "nome": "Adzic",
-              "costo": 5
+              "id": 6844,
+              "nome": "Rowe",
+              "costo": 6,
+              "statoM": 2
             }
           ],
           "c4": [
@@ -5058,13 +6071,21 @@
           ],
           "c5": [
             {
+              "id": 6398,
+              "nome": "Isaksen",
+              "costo": 22,
+              "statoM": 2
+            }
+          ],
+          "c6": [
+            {
               "id": 6372,
               "nome": "Moreira",
               "costo": 15,
               "statoM": 1
             }
           ],
-          "c6": [
+          "c7": [
             {
               "id": 6252,
               "nome": "Folorunsho",
@@ -5072,19 +6093,12 @@
               "statoM": 1
             }
           ],
-          "c7": [
-            {
-              "id": 5007,
-              "nome": "Ilic",
-              "costo": 4,
-              "statoM": 1
-            }
-          ],
           "c8": [
             {
-              "id": 2194,
-              "nome": "Calhanoglu",
-              "costo": 27
+              "id": 4479,
+              "nome": "Elmas",
+              "costo": 13,
+              "statoM": 2
             }
           ],
           "a1": [
@@ -5103,24 +6117,25 @@
           ],
           "a3": [
             {
-              "id": 6397,
-              "nome": "Ramos G.",
-              "costo": 25,
-              "statoM": 1
+              "id": 6435,
+              "nome": "Krstovic",
+              "costo": 29,
+              "statoM": 2
             }
           ],
           "a4": [
             {
-              "id": 6204,
-              "nome": "Kvernadze",
-              "costo": 4
+              "id": 5585,
+              "nome": "Malen",
+              "costo": 34
             }
           ],
           "a5": [
             {
-              "id": 5585,
-              "nome": "Malen",
-              "costo": 34
+              "id": 4387,
+              "nome": "Adorante",
+              "costo": 6,
+              "statoM": 2
             }
           ],
           "a6": [
@@ -5181,6 +6196,55 @@
           "ruolo": "a",
           "costo": 20,
           "svincolatoM": 1
+        },
+        {
+          "id": 6681,
+          "nome": "Sagrado",
+          "ruolo": "d",
+          "costo": 2,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2296,
+          "nome": "Mancini",
+          "ruolo": "d",
+          "costo": 15,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6677,
+          "nome": "Adzic",
+          "ruolo": "c",
+          "costo": 5,
+          "svincolatoM": 2
+        },
+        {
+          "id": 5007,
+          "nome": "Ilic",
+          "ruolo": "c",
+          "costo": 4,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2194,
+          "nome": "Calhanoglu",
+          "ruolo": "c",
+          "costo": 27,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6397,
+          "nome": "Ramos G.",
+          "ruolo": "a",
+          "costo": 25,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6204,
+          "nome": "Kvernadze",
+          "ruolo": "a",
+          "costo": 4,
+          "svincolatoM": 2
         }
       ]
     },
@@ -5190,23 +6254,24 @@
         {
           "p1": [
             {
-              "id": 6662,
-              "nome": "Corvi",
-              "costo": 1
-            }
-          ],
-          "p2": [
-            {
               "id": 5116,
               "nome": "Martinez Jo.",
               "costo": 17
             }
           ],
-          "p3": [
+          "p2": [
             {
               "id": 2814,
               "nome": "Provedel",
               "costo": 2
+            }
+          ],
+          "p3": [
+            {
+              "id": 1926,
+              "nome": "Di Gennaro",
+              "costo": 1,
+              "statoM": 2
             }
           ],
           "d1": [
@@ -5227,44 +6292,47 @@
           ],
           "d3": [
             {
-              "id": 7294,
-              "nome": "Valdepenas",
-              "costo": 6
+              "id": 7175,
+              "nome": "Joao Mario",
+              "costo": 7,
+              "statoM": 2
             }
           ],
           "d4": [
-            {
-              "id": 7181,
-              "nome": "Wesley",
-              "costo": 17
-            }
-          ],
-          "d5": [
-            {
-              "id": 6638,
-              "nome": "Marin R.",
-              "costo": 2
-            }
-          ],
-          "d6": [
             {
               "id": 5877,
               "nome": "Carlos Augusto",
               "costo": 7
             }
           ],
-          "d7": [
+          "d5": [
             {
               "id": 5022,
               "nome": "Pavlovic",
               "costo": 14
             }
           ],
-          "d8": [
+          "d6": [
             {
               "id": 4994,
               "nome": "Vojvoda",
               "costo": 8
+            }
+          ],
+          "d7": [
+            {
+              "id": 4657,
+              "nome": "Celik",
+              "costo": 6,
+              "statoM": 2
+            }
+          ],
+          "d8": [
+            {
+              "id": 4433,
+              "nome": "Zortea",
+              "costo": 9,
+              "statoM": 2
             }
           ],
           "c1": [
@@ -5278,7 +6346,7 @@
             {
               "id": 6908,
               "nome": "Atta",
-              "costo": 17
+              "costo": 8
             }
           ],
           "c3": [
@@ -5292,7 +6360,7 @@
             {
               "id": 6549,
               "nome": "Pierotti",
-              "costo": 6
+              "costo": 3
             }
           ],
           "c5": [
@@ -5342,32 +6410,33 @@
           ],
           "a3": [
             {
+              "id": 6434,
+              "nome": "Yildiz",
+              "costo": 11,
+              "statoM": 2
+            }
+          ],
+          "a4": [
+            {
               "id": 6204,
               "nome": "Kvernadze",
               "costo": 11,
               "statoM": 1
             }
           ],
-          "a4": [
+          "a5": [
             {
               "id": 5585,
               "nome": "Malen",
               "costo": 34
             }
           ],
-          "a5": [
+          "a6": [
             {
               "id": 2764,
               "nome": "Martinez L.",
               "costo": 36,
               "statoM": 1
-            }
-          ],
-          "a6": [
-            {
-              "id": 2137,
-              "nome": "Scamacca",
-              "costo": 19
             }
           ]
         }
@@ -5421,6 +6490,41 @@
           "ruolo": "a",
           "costo": 18,
           "svincolatoM": 1
+        },
+        {
+          "id": 6662,
+          "nome": "Corvi",
+          "ruolo": "p",
+          "costo": 1,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7294,
+          "nome": "Valdepenas",
+          "ruolo": "d",
+          "costo": 6,
+          "svincolatoM": 2
+        },
+        {
+          "id": 7181,
+          "nome": "Wesley",
+          "ruolo": "d",
+          "costo": 17,
+          "svincolatoM": 2
+        },
+        {
+          "id": 6638,
+          "nome": "Marin R.",
+          "ruolo": "d",
+          "costo": 2,
+          "svincolatoM": 2
+        },
+        {
+          "id": 2137,
+          "nome": "Scamacca",
+          "ruolo": "a",
+          "costo": 19,
+          "svincolatoM": 2
         }
       ]
     },
