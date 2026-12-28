@@ -7,9 +7,9 @@
                 {
                     "id": 7,
                     "nome": "A.C. Marchigiana",
-                    "variazione": 3,
+                    "variazione": 1,
                     "posizione": 1,
-                    "punteggio": 1197.0,
+                    "punteggio": 1282.5,
                     "border": "#E9262E",
                     "punteggiGiornata": {
                         "7": 74.0,
@@ -20,15 +20,16 @@
                         "12": 100.0,
                         "13": 83.0,
                         "14": 68.0,
-                        "15": 92.0
+                        "15": 92.0,
+                        "16": 85.5
                     }
                 },
                 {
                     "id": 22,
                     "nome": "DG Team",
-                    "variazione": 1,
+                    "variazione": 2,
                     "posizione": 2,
-                    "punteggio": 1196.5,
+                    "punteggio": 1276.0,
                     "border": "#3C3D3D",
                     "punteggiGiornata": {
                         "7": 89.5,
@@ -39,15 +40,16 @@
                         "12": 93.5,
                         "13": 81.5,
                         "14": 72.0,
-                        "15": 81.5
+                        "15": 81.5,
+                        "16": 79.5
                     }
                 },
                 {
                     "id": 12,
                     "nome": "Amala fc",
-                    "variazione": 2,
+                    "variazione": 3,
                     "posizione": 3,
-                    "punteggio": 1191.0,
+                    "punteggio": 1267.5,
                     "border": "#E9484E",
                     "punteggiGiornata": {
                         "7": 85.0,
@@ -58,7 +60,8 @@
                         "12": 100.0,
                         "13": 89.0,
                         "14": 71.5,
-                        "15": 76.0
+                        "15": 76.0,
+                        "16": 76.5
                     }
                 },
                 {
@@ -66,7 +69,7 @@
                     "nome": "TenenteRagno",
                     "variazione": 4,
                     "posizione": 4,
-                    "punteggio": 1178.0,
+                    "punteggio": 1258.5,
                     "border": "#990B5A",
                     "punteggiGiornata": {
                         "7": 67.0,
@@ -77,53 +80,16 @@
                         "12": 98.5,
                         "13": 92.5,
                         "14": 62.5,
-                        "15": 86.5
-                    }
-                },
-                {
-                    "id": 9,
-                    "nome": "Hertha Vernello VII - La maturazione",
-                    "variazione": 5,
-                    "posizione": 5,
-                    "punteggio": 1163.5,
-                    "border": "#773448",
-                    "punteggiGiornata": {
-                        "7": 79.5,
-                        "8": 75.0,
-                        "9": 86.0,
-                        "10": 80.5,
-                        "11": 76.0,
-                        "12": 91.0,
-                        "13": 80.0,
-                        "14": 73.5,
-                        "15": 81.5
-                    }
-                },
-                {
-                    "id": 3,
-                    "nome": "Spera Ebbasta",
-                    "variazione": 9,
-                    "posizione": 6,
-                    "punteggio": 1151.0,
-                    "border": "#5D2A82",
-                    "punteggiGiornata": {
-                        "7": 73.0,
-                        "8": 76.5,
-                        "9": 80.5,
-                        "10": 74.5,
-                        "11": 75.5,
-                        "12": 103.0,
-                        "13": 72.0,
-                        "14": 74.5,
-                        "15": 78.0
+                        "15": 86.5,
+                        "16": 80.5
                     }
                 },
                 {
                     "id": 24,
                     "nome": "MESSI MALE FC",
-                    "variazione": 10,
-                    "posizione": 7,
-                    "punteggio": 1149.5,
+                    "variazione": 7,
+                    "posizione": 5,
+                    "punteggio": 1242.0,
                     "border": "#10499E",
                     "punteggiGiornata": {
                         "7": 72.0,
@@ -134,34 +100,56 @@
                         "12": 99.5,
                         "13": 81.0,
                         "14": 58.0,
-                        "15": 80.5
+                        "15": 80.5,
+                        "16": 92.5
                     }
                 },
                 {
-                    "id": 23,
-                    "nome": "HAPPY MILF FC",
-                    "variazione": 6,
-                    "posizione": 8,
-                    "punteggio": 1146.5,
-                    "border": "#CD0A16",
+                    "id": 9,
+                    "nome": "Hertha Vernello VII - La maturazione",
+                    "variazione": 5,
+                    "posizione": 6,
+                    "punteggio": 1238.5,
+                    "border": "#773448",
                     "punteggiGiornata": {
-                        "7": 74.0,
-                        "8": 59.0,
-                        "9": 82.0,
-                        "10": 81.0,
-                        "11": 76.5,
-                        "12": 104.0,
-                        "13": 82.0,
-                        "14": 73.0,
-                        "15": 71.5
+                        "7": 79.5,
+                        "8": 75.0,
+                        "9": 86.0,
+                        "10": 80.5,
+                        "11": 76.0,
+                        "12": 91.0,
+                        "13": 80.0,
+                        "14": 73.5,
+                        "15": 81.5,
+                        "16": 75.0
+                    }
+                },
+                {
+                    "id": 3,
+                    "nome": "Spera Ebbasta",
+                    "variazione": 6,
+                    "posizione": 7,
+                    "punteggio": 1237.5,
+                    "border": "#5D2A82",
+                    "punteggiGiornata": {
+                        "7": 73.0,
+                        "8": 76.5,
+                        "9": 80.5,
+                        "10": 74.5,
+                        "11": 75.5,
+                        "12": 103.0,
+                        "13": 72.0,
+                        "14": 74.5,
+                        "15": 78.0,
+                        "16": 86.5
                     }
                 },
                 {
                     "id": 15,
                     "nome": "all in - quae intus",
-                    "variazione": 8,
-                    "posizione": 9,
-                    "punteggio": 1146.5,
+                    "variazione": 9,
+                    "posizione": 8,
+                    "punteggio": 1230.5,
                     "border": "#6A3394",
                     "punteggiGiornata": {
                         "7": 75.0,
@@ -172,15 +160,16 @@
                         "12": 94.0,
                         "13": 86.5,
                         "14": 67.0,
-                        "15": 71.5
+                        "15": 71.5,
+                        "16": 84.0
                     }
                 },
                 {
                     "id": 1,
                     "nome": "FC Carmine",
-                    "variazione": 13,
-                    "posizione": 10,
-                    "punteggio": 1144.5,
+                    "variazione": 10,
+                    "posizione": 9,
+                    "punteggio": 1227.5,
                     "border": "#652D8E",
                     "punteggiGiornata": {
                         "7": 80.5,
@@ -191,34 +180,16 @@
                         "12": 95.5,
                         "13": 76.0,
                         "14": 66.5,
-                        "15": 80.0
-                    }
-                },
-                {
-                    "id": 16,
-                    "nome": "Zanzibar",
-                    "variazione": 11,
-                    "posizione": 11,
-                    "punteggio": 1144.5,
-                    "border": "#FA0F1E",
-                    "punteggiGiornata": {
-                        "7": 76.0,
-                        "8": 73.0,
-                        "9": 80.0,
-                        "10": 76.0,
-                        "11": 67.5,
-                        "12": 99.5,
-                        "13": 83.0,
-                        "14": 61.0,
-                        "15": 77.0
+                        "15": 80.0,
+                        "16": 83.0
                     }
                 },
                 {
                     "id": 17,
                     "nome": "FC TORETTO",
                     "variazione": 12,
-                    "posizione": 12,
-                    "punteggio": 1144.0,
+                    "posizione": 10,
+                    "punteggio": 1224.5,
                     "border": "#F92734",
                     "punteggiGiornata": {
                         "7": 73.0,
@@ -229,15 +200,16 @@
                         "12": 84.0,
                         "13": 83.0,
                         "14": 57.5,
-                        "15": 78.5
+                        "15": 78.5,
+                        "16": 80.5
                     }
                 },
                 {
                     "id": 14,
                     "nome": "G.s.11",
-                    "variazione": 7,
-                    "posizione": 13,
-                    "punteggio": 1142.0,
+                    "variazione": 13,
+                    "posizione": 11,
+                    "punteggio": 1224.0,
                     "border": "#5CADA7",
                     "punteggiGiornata": {
                         "7": 77.5,
@@ -248,7 +220,48 @@
                         "12": 80.0,
                         "13": 88.5,
                         "14": 67.5,
-                        "15": 67.0
+                        "15": 67.0,
+                        "16": 82.0
+                    }
+                },
+                {
+                    "id": 16,
+                    "nome": "Zanzibar",
+                    "variazione": 11,
+                    "posizione": 12,
+                    "punteggio": 1223.5,
+                    "border": "#FA0F1E",
+                    "punteggiGiornata": {
+                        "7": 76.0,
+                        "8": 73.0,
+                        "9": 80.0,
+                        "10": 76.0,
+                        "11": 67.5,
+                        "12": 99.5,
+                        "13": 83.0,
+                        "14": 61.0,
+                        "15": 77.0,
+                        "16": 79.0
+                    }
+                },
+                {
+                    "id": 23,
+                    "nome": "HAPPY MILF FC",
+                    "variazione": 8,
+                    "posizione": 13,
+                    "punteggio": 1223.0,
+                    "border": "#CD0A16",
+                    "punteggiGiornata": {
+                        "7": 74.0,
+                        "8": 59.0,
+                        "9": 82.0,
+                        "10": 81.0,
+                        "11": 76.5,
+                        "12": 104.0,
+                        "13": 82.0,
+                        "14": 73.0,
+                        "15": 71.5,
+                        "16": 76.5
                     }
                 },
                 {
@@ -256,7 +269,7 @@
                     "nome": "sam PDOR",
                     "variazione": 14,
                     "posizione": 14,
-                    "punteggio": 1132.0,
+                    "punteggio": 1217.0,
                     "border": "#0B22F4",
                     "punteggiGiornata": {
                         "7": 63.0,
@@ -267,7 +280,8 @@
                         "12": 101.0,
                         "13": 71.0,
                         "14": 78.5,
-                        "15": 78.0
+                        "15": 78.0,
+                        "16": 85.0
                     }
                 },
                 {
@@ -275,7 +289,7 @@
                     "nome": "Sgherza s  Fc",
                     "variazione": 15,
                     "posizione": 15,
-                    "punteggio": 1130.0,
+                    "punteggio": 1210.0,
                     "border": "#0B0FFF",
                     "punteggiGiornata": {
                         "7": 67.5,
@@ -286,34 +300,16 @@
                         "12": 98.5,
                         "13": 81.5,
                         "14": 55.5,
-                        "15": 76.0
-                    }
-                },
-                {
-                    "id": 19,
-                    "nome": "AG13 FC",
-                    "variazione": 20,
-                    "posizione": 16,
-                    "punteggio": 1120.0,
-                    "border": "#1DA6E0",
-                    "punteggiGiornata": {
-                        "7": 70.5,
-                        "8": 72.5,
-                        "9": 71.0,
-                        "10": 72.0,
-                        "11": 67.5,
-                        "12": 93.5,
-                        "13": 73.5,
-                        "14": 61.5,
-                        "15": 87.5
+                        "15": 76.0,
+                        "16": 80.0
                     }
                 },
                 {
                     "id": 2,
                     "nome": "FC Santo Stefano",
-                    "variazione": 16,
-                    "posizione": 17,
-                    "punteggio": 1119.0,
+                    "variazione": 17,
+                    "posizione": 16,
+                    "punteggio": 1204.5,
                     "border": "#F78A8A",
                     "punteggiGiornata": {
                         "7": 67.5,
@@ -324,34 +320,16 @@
                         "12": 88.0,
                         "13": 77.5,
                         "14": 69.5,
-                        "15": 77.5
-                    }
-                },
-                {
-                    "id": 21,
-                    "nome": "VeroMat29",
-                    "variazione": 17,
-                    "posizione": 18,
-                    "punteggio": 1118.5,
-                    "border": "#2AF4F3",
-                    "punteggiGiornata": {
-                        "7": 62.5,
-                        "8": 71.0,
-                        "9": 81.5,
-                        "10": 74.5,
-                        "11": 69.5,
-                        "12": 91.0,
-                        "13": 68.0,
-                        "14": 58.0,
-                        "15": 80.0
+                        "15": 77.5,
+                        "16": 85.5
                     }
                 },
                 {
                     "id": 20,
                     "nome": "REVOLUTION",
                     "variazione": 19,
-                    "posizione": 19,
-                    "punteggio": 1114.5,
+                    "posizione": 17,
+                    "punteggio": 1204.5,
                     "border": "#901F1F",
                     "punteggiGiornata": {
                         "7": 75.5,
@@ -362,15 +340,56 @@
                         "12": 79.5,
                         "13": 85.0,
                         "14": 57.5,
-                        "15": 81.0
+                        "15": 81.0,
+                        "16": 90.0
+                    }
+                },
+                {
+                    "id": 21,
+                    "nome": "VeroMat29",
+                    "variazione": 18,
+                    "posizione": 18,
+                    "punteggio": 1195.5,
+                    "border": "#2AF4F3",
+                    "punteggiGiornata": {
+                        "7": 62.5,
+                        "8": 71.0,
+                        "9": 81.5,
+                        "10": 74.5,
+                        "11": 69.5,
+                        "12": 91.0,
+                        "13": 68.0,
+                        "14": 58.0,
+                        "15": 80.0,
+                        "16": 77.0
+                    }
+                },
+                {
+                    "id": 19,
+                    "nome": "AG13 FC",
+                    "variazione": 16,
+                    "posizione": 19,
+                    "punteggio": 1188.5,
+                    "border": "#1DA6E0",
+                    "punteggiGiornata": {
+                        "7": 70.5,
+                        "8": 72.5,
+                        "9": 71.0,
+                        "10": 72.0,
+                        "11": 67.5,
+                        "12": 93.5,
+                        "13": 73.5,
+                        "14": 61.5,
+                        "15": 87.5,
+                        "16": 68.5
                     }
                 },
                 {
                     "id": 6,
                     "nome": "San Marino",
-                    "variazione": 18,
+                    "variazione": 20,
                     "posizione": 20,
-                    "punteggio": 1106.5,
+                    "punteggio": 1184.0,
                     "border": "#ACE2F9",
                     "punteggiGiornata": {
                         "7": 68.5,
@@ -381,7 +400,8 @@
                         "12": 90.0,
                         "13": 72.0,
                         "14": 71.0,
-                        "15": 71.0
+                        "15": 71.0,
+                        "16": 77.5
                     }
                 },
                 {
@@ -389,7 +409,7 @@
                     "nome": "Longobarda united",
                     "variazione": 21,
                     "posizione": 21,
-                    "punteggio": 1103.0,
+                    "punteggio": 1183.0,
                     "border": "#EC7074",
                     "punteggiGiornata": {
                         "7": 73.0,
@@ -400,7 +420,8 @@
                         "12": 104.5,
                         "13": 80.5,
                         "14": 52.0,
-                        "15": 72.0
+                        "15": 72.0,
+                        "16": 80.0
                     }
                 },
                 {
@@ -408,7 +429,7 @@
                     "nome": "SenzaNome",
                     "variazione": 22,
                     "posizione": 22,
-                    "punteggio": 1099.5,
+                    "punteggio": 1182.0,
                     "border": "#393C3D",
                     "punteggiGiornata": {
                         "7": 53.5,
@@ -419,7 +440,8 @@
                         "12": 96.5,
                         "13": 80.5,
                         "14": 66.5,
-                        "15": 80.0
+                        "15": 80.0,
+                        "16": 82.5
                     }
                 },
                 {
@@ -427,7 +449,7 @@
                     "nome": "Squarta Praga",
                     "variazione": 23,
                     "posizione": 23,
-                    "punteggio": 1039.0,
+                    "punteggio": 1115.0,
                     "border": "#550808",
                     "punteggiGiornata": {
                         "7": 64.5,
@@ -438,7 +460,8 @@
                         "12": 101.5,
                         "13": 83.0,
                         "14": 63.0,
-                        "15": 76.0
+                        "15": 76.0,
+                        "16": 76.0
                     }
                 },
                 {
@@ -446,7 +469,7 @@
                     "nome": "Banana83",
                     "variazione": 24,
                     "posizione": 24,
-                    "punteggio": 1000.5,
+                    "punteggio": 1072.5,
                     "border": "#FAD7D7",
                     "punteggiGiornata": {
                         "7": 57.0,
@@ -457,11 +480,12 @@
                         "12": 84.0,
                         "13": 74.5,
                         "14": 50.5,
-                        "15": 66.5
+                        "15": 66.5,
+                        "16": 72.0
                     }
                 }
             ],
-            "ultimaGiornata": 15
+            "ultimaGiornata": 16
         },
         {
             "id": 4,
@@ -1298,6 +1322,14 @@
                     "nome": "A.C. Marchigiana",
                     "border": "#E9262E",
                     "punteggio": 92.0
+                },
+                {
+                    "id": 16,
+                    "titolo": "Giornata 16",
+                    "id_S": 24,
+                    "nome": "MESSI MALE FC",
+                    "border": "#10499E",
+                    "punteggio": 92.5
                 }
             ]
         },
@@ -3837,104 +3869,104 @@
                     "nome": "A.C. Marchigiana",
                     "border": "#E9262E",
                     "posizione": 1,
-                    "giocate": 15,
-                    "vinte": 8,
+                    "giocate": 16,
+                    "vinte": 9,
                     "pari": 4,
                     "perso": 3,
-                    "punteggio": 28,
-                    "gf": 41,
-                    "gs": 31
+                    "punteggio": 31,
+                    "gf": 45,
+                    "gs": 34
+                },
+                {
+                    "id": 3,
+                    "nome": "Spera Ebbasta",
+                    "posizione": 2,
+                    "giocate": 16,
+                    "vinte": 6,
+                    "pari": 5,
+                    "perso": 5,
+                    "punteggio": 23,
+                    "gf": 40,
+                    "gs": 40,
+                    "border": "#5D2A82"
                 },
                 {
                     "id": 11,
                     "nome": "Squarta Praga",
                     "border": "#550808",
-                    "posizione": 2,
-                    "giocate": 15,
-                    "vinte": 6,
-                    "pari": 4,
-                    "perso": 5,
-                    "punteggio": 22,
-                    "gf": 29,
-                    "gs": 29
-                },
-                {
-                    "id": 3,
-                    "nome": "Spera Ebbasta",
                     "posizione": 3,
-                    "giocate": 15,
+                    "giocate": 16,
                     "vinte": 6,
                     "pari": 4,
-                    "perso": 5,
+                    "perso": 6,
                     "punteggio": 22,
-                    "gf": 36,
-                    "gs": 36,
-                    "border": "#5D2A82"
+                    "gf": 31,
+                    "gs": 32
                 },
                 {
                     "id": 16,
                     "nome": "Zanzibar",
                     "border": "#FA0F1E",
                     "posizione": 4,
-                    "giocate": 15,
+                    "giocate": 16,
                     "vinte": 5,
-                    "pari": 5,
+                    "pari": 6,
                     "perso": 5,
-                    "punteggio": 20,
-                    "gf": 35,
-                    "gs": 36
+                    "punteggio": 21,
+                    "gf": 38,
+                    "gs": 39
                 },
                 {
                     "id": 8,
                     "nome": "TenenteRagno",
                     "border": "#990B5A",
                     "posizione": 5,
-                    "giocate": 15,
+                    "giocate": 16,
                     "vinte": 4,
                     "pari": 8,
-                    "perso": 3,
+                    "perso": 4,
                     "punteggio": 20,
-                    "gf": 37,
-                    "gs": 31
+                    "gf": 40,
+                    "gs": 35
                 },
                 {
                     "id": 10,
                     "nome": "sam PDOR",
                     "border": "#0B22F4",
                     "posizione": 6,
-                    "giocate": 15,
+                    "giocate": 16,
                     "vinte": 5,
-                    "pari": 3,
+                    "pari": 4,
                     "perso": 7,
-                    "punteggio": 18,
-                    "gf": 32,
-                    "gs": 38
+                    "punteggio": 19,
+                    "gf": 36,
+                    "gs": 42
                 },
                 {
                     "id": 18,
                     "nome": "Sgherza s  Fc",
                     "border": "#0B0FFF",
                     "posizione": 7,
-                    "giocate": 15,
+                    "giocate": 16,
                     "vinte": 4,
-                    "pari": 5,
+                    "pari": 6,
                     "perso": 6,
-                    "punteggio": 17,
-                    "gf": 32,
-                    "gs": 33
+                    "punteggio": 18,
+                    "gf": 35,
+                    "gs": 36
                 },
                 {
                     "id": 13,
                     "nome": "SenzaNome",
                     "border": "#393C3D",
                     "posizione": 8,
-                    "giocate": 15,
-                    "vinte": 3,
+                    "giocate": 16,
+                    "vinte": 4,
                     "pari": 5,
                     "perso": 7,
-                    "punteggio": 14,
-                    "gf": 29,
-                    "gs": 37
+                    "punteggio": 17,
+                    "gf": 32,
+                    "gs": 39
                 }
             ],
             "risultati": [
@@ -4189,6 +4221,34 @@
                     "ospite": 13,
                     "golCasa": 2,
                     "golOspite": 3
+                },
+                {
+                    "giornata": 16,
+                    "casa": 3,
+                    "ospite": 10,
+                    "golCasa": 4,
+                    "golOspite": 4
+                },
+                {
+                    "giornata": 16,
+                    "casa": 16,
+                    "ospite": 18,
+                    "golCasa": 3,
+                    "golOspite": 3
+                },
+                {
+                    "giornata": 16,
+                    "casa": 13,
+                    "ospite": 11,
+                    "golCasa": 3,
+                    "golOspite": 2
+                },
+                {
+                    "giornata": 16,
+                    "casa": 8,
+                    "ospite": 7,
+                    "golCasa": 3,
+                    "golOspite": 4
                 }
             ]
         },
@@ -4201,104 +4261,104 @@
                     "nome": "Hertha Vernello VII - La maturazione",
                     "border": "#773448",
                     "posizione": 1,
-                    "giocate": 15,
+                    "giocate": 16,
                     "vinte": 6,
-                    "pari": 7,
+                    "pari": 8,
                     "perso": 2,
-                    "punteggio": 25,
-                    "gf": 35,
-                    "gs": 29
+                    "punteggio": 26,
+                    "gf": 37,
+                    "gs": 31
                 },
                 {
                     "id": 21,
                     "nome": "VeroMat29",
                     "border": "#2AF4F3",
                     "posizione": 2,
-                    "giocate": 15,
+                    "giocate": 16,
                     "vinte": 7,
-                    "pari": 4,
+                    "pari": 5,
                     "perso": 4,
-                    "punteggio": 25,
-                    "gf": 29,
-                    "gs": 27
-                },
-                {
-                    "id": 23,
-                    "nome": "HAPPY MILF FC",
-                    "border": "#CD0A16",
-                    "posizione": 3,
-                    "giocate": 15,
-                    "vinte": 6,
-                    "pari": 4,
-                    "perso": 5,
-                    "punteggio": 22,
-                    "gf": 35,
-                    "gs": 33
+                    "punteggio": 26,
+                    "gf": 31,
+                    "gs": 29
                 },
                 {
                     "id": 1,
                     "nome": "FC Carmine",
                     "border": "#652D8E",
-                    "posizione": 4,
-                    "giocate": 15,
-                    "vinte": 5,
+                    "posizione": 3,
+                    "giocate": 16,
+                    "vinte": 6,
                     "pari": 7,
                     "perso": 3,
-                    "punteggio": 22,
-                    "gf": 32,
-                    "gs": 28
+                    "punteggio": 25,
+                    "gf": 35,
+                    "gs": 29
                 },
                 {
                     "id": 15,
                     "nome": "all in - quae intus",
                     "border": "#6A3394",
-                    "posizione": 5,
-                    "giocate": 15,
-                    "vinte": 6,
+                    "posizione": 4,
+                    "giocate": 16,
+                    "vinte": 7,
                     "pari": 3,
                     "perso": 6,
-                    "punteggio": 21,
-                    "gf": 33,
-                    "gs": 33
+                    "punteggio": 24,
+                    "gf": 37,
+                    "gs": 35
                 },
                 {
                     "id": 17,
                     "nome": "FC TORETTO",
                     "border": "#F92734",
-                    "posizione": 6,
-                    "giocate": 15,
-                    "vinte": 6,
+                    "posizione": 5,
+                    "giocate": 16,
+                    "vinte": 7,
                     "pari": 3,
                     "perso": 6,
-                    "punteggio": 21,
-                    "gf": 35,
-                    "gs": 31
+                    "punteggio": 24,
+                    "gf": 38,
+                    "gs": 33
+                },
+                {
+                    "id": 23,
+                    "nome": "HAPPY MILF FC",
+                    "border": "#CD0A16",
+                    "posizione": 6,
+                    "giocate": 16,
+                    "vinte": 6,
+                    "pari": 4,
+                    "perso": 6,
+                    "punteggio": 22,
+                    "gf": 37,
+                    "gs": 36
                 },
                 {
                     "id": 19,
                     "nome": "AG13 FC",
                     "border": "#1DA6E0",
                     "posizione": 7,
-                    "giocate": 15,
+                    "giocate": 16,
                     "vinte": 4,
                     "pari": 6,
-                    "perso": 5,
+                    "perso": 6,
                     "punteggio": 18,
-                    "gf": 29,
-                    "gs": 29
+                    "gf": 30,
+                    "gs": 32
                 },
                 {
                     "id": 4,
                     "nome": "Banana83",
                     "border": "#FAD7D7",
                     "posizione": 8,
-                    "giocate": 15,
+                    "giocate": 16,
                     "vinte": 2,
                     "pari": 2,
-                    "perso": 11,
+                    "perso": 12,
                     "punteggio": 8,
-                    "gf": 17,
-                    "gs": 35
+                    "gf": 19,
+                    "gs": 39
                 }
             ],
             "risultati": [
@@ -4553,6 +4613,34 @@
                     "ospite": 1,
                     "golCasa": 1,
                     "golOspite": 3
+                },
+                {
+                    "giornata": 16,
+                    "casa": 4,
+                    "ospite": 15,
+                    "golCasa": 2,
+                    "golOspite": 4
+                },
+                {
+                    "giornata": 16,
+                    "casa": 1,
+                    "ospite": 19,
+                    "golCasa": 3,
+                    "golOspite": 1
+                },
+                {
+                    "giornata": 16,
+                    "casa": 23,
+                    "ospite": 17,
+                    "golCasa": 2,
+                    "golOspite": 3
+                },
+                {
+                    "giornata": 16,
+                    "casa": 9,
+                    "ospite": 21,
+                    "golCasa": 2,
+                    "golOspite": 2
                 }
             ]
         },
@@ -4565,104 +4653,104 @@
                     "nome": "DG Team",
                     "border": "#3C3D3D",
                     "posizione": 1,
-                    "giocate": 15,
-                    "vinte": 11,
+                    "giocate": 16,
+                    "vinte": 12,
                     "pari": 1,
                     "perso": 3,
-                    "punteggio": 34,
-                    "gf": 42,
-                    "gs": 28
+                    "punteggio": 37,
+                    "gf": 45,
+                    "gs": 30
                 },
                 {
                     "id": 24,
                     "nome": "MESSI MALE FC",
                     "border": "#10499E",
                     "posizione": 2,
-                    "giocate": 15,
-                    "vinte": 7,
+                    "giocate": 16,
+                    "vinte": 8,
                     "pari": 4,
                     "perso": 4,
-                    "punteggio": 25,
-                    "gf": 36,
-                    "gs": 30
-                },
-                {
-                    "id": 12,
-                    "nome": "Amala fc",
-                    "border": "#E9484E",
-                    "posizione": 3,
-                    "giocate": 15,
-                    "vinte": 7,
-                    "pari": 3,
-                    "perso": 5,
-                    "punteggio": 24,
+                    "punteggio": 28,
                     "gf": 41,
-                    "gs": 38
+                    "gs": 33
                 },
                 {
                     "id": 14,
                     "nome": "G.s.11",
                     "border": "#5CADA7",
-                    "posizione": 4,
-                    "giocate": 15,
-                    "vinte": 7,
+                    "posizione": 3,
+                    "giocate": 16,
+                    "vinte": 8,
                     "pari": 2,
                     "perso": 6,
-                    "punteggio": 23,
-                    "gf": 33,
-                    "gs": 32
+                    "punteggio": 26,
+                    "gf": 36,
+                    "gs": 34
+                },
+                {
+                    "id": 12,
+                    "nome": "Amala fc",
+                    "border": "#E9484E",
+                    "posizione": 4,
+                    "giocate": 16,
+                    "vinte": 7,
+                    "pari": 3,
+                    "perso": 6,
+                    "punteggio": 24,
+                    "gf": 43,
+                    "gs": 41
                 },
                 {
                     "id": 20,
                     "nome": "REVOLUTION",
                     "border": "#901F1F",
                     "posizione": 5,
-                    "giocate": 15,
-                    "vinte": 5,
+                    "giocate": 16,
+                    "vinte": 6,
                     "pari": 4,
                     "perso": 6,
-                    "punteggio": 19,
-                    "gf": 30,
-                    "gs": 39
+                    "punteggio": 22,
+                    "gf": 35,
+                    "gs": 43
                 },
                 {
                     "id": 5,
                     "nome": "Longobarda united",
                     "border": "#EC7074",
                     "posizione": 6,
-                    "giocate": 15,
+                    "giocate": 16,
                     "vinte": 4,
                     "pari": 4,
-                    "perso": 7,
+                    "perso": 8,
                     "punteggio": 16,
-                    "gf": 29,
-                    "gs": 35
+                    "gf": 32,
+                    "gs": 40
                 },
                 {
                     "id": 2,
                     "nome": "FC Santo Stefano",
                     "border": "#F78A8A",
                     "posizione": 7,
-                    "giocate": 15,
+                    "giocate": 16,
                     "vinte": 4,
                     "pari": 3,
-                    "perso": 8,
+                    "perso": 9,
                     "punteggio": 15,
-                    "gf": 29,
-                    "gs": 34
+                    "gf": 33,
+                    "gs": 39
                 },
                 {
                     "id": 6,
                     "nome": "San Marino",
                     "border": "#ACE2F9",
                     "posizione": 8,
-                    "giocate": 15,
+                    "giocate": 16,
                     "vinte": 3,
                     "pari": 3,
-                    "perso": 9,
+                    "perso": 10,
                     "punteggio": 12,
-                    "gf": 28,
-                    "gs": 32
+                    "gf": 30,
+                    "gs": 35
                 }
             ],
             "risultati": [
@@ -4917,6 +5005,34 @@
                     "ospite": 24,
                     "golCasa": 3,
                     "golOspite": 3
+                },
+                {
+                    "giornata": 16,
+                    "casa": 2,
+                    "ospite": 20,
+                    "golCasa": 4,
+                    "golOspite": 5
+                },
+                {
+                    "giornata": 16,
+                    "casa": 24,
+                    "ospite": 5,
+                    "golCasa": 5,
+                    "golOspite": 3
+                },
+                {
+                    "giornata": 16,
+                    "casa": 22,
+                    "ospite": 12,
+                    "golCasa": 3,
+                    "golOspite": 2
+                },
+                {
+                    "giornata": 16,
+                    "casa": 14,
+                    "ospite": 6,
+                    "golCasa": 3,
+                    "golOspite": 2
                 }
             ]
         }
